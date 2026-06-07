@@ -1,0 +1,533 @@
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@id": "https://www.pescamallorca.online/zonas/cala-figuera-formentor",
+            "@type": "Place",
+            "name": "Cala Figuera",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Pollença",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.9536,
+                "longitude": 3.1714
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/cala-figuera-1.webp",
+                "https://www.pescamallorca.online/assets/img/spots/todos/cala-figuera-2.webp"
+            ],
+            "keywords": "Zona de pesca, Acceso difícil, Fondo rocoso, Pesca profunda, Acantilado",
+            "description": "Impresionante caleta virgen rodeada de acantilados en el extremo norte de la isla, ideal para buscar especies de roca de gran tamaño.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Llegar requiere descender a pie por un sendero de cabras durante 20 minutos desde la carretera de Formentor, con un aparcamiento muy limitado y siendo obligatorio el uso de calzado técnico."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Destaca por su roca escarpada con caídas abruptas que superan los 20 metros a poca distancia de la orilla."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Mero, Dentón, Cabracho (Cap-roig), Serrano, Serviola, Congrio, Morena, Espetón / Barracuda"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Rockfishing pesado, Shore Jigging, Pesca a fondo con cebo vivo"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Día, Amanecer, Atardecer"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/playa-de-muro-es-comu",
+            "@type": "Place",
+            "name": "Playa de Muro",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Muro",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.7891,
+                "longitude": 3.1235
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/playa-muro-1.webp",
+                "https://www.pescamallorca.online/assets/img/spots/todos/playa-muro-2.webp"
+            ],
+            "keywords": "Zona de pesca, Acceso fácil, Fondo arenoso, Pesca nocturna, Surfcasting",
+            "description": "Extensa playa de arena blanca y aguas someras en la Bahía de Alcúdia, perfecta para la pesca nocturna de espáridos.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Es muy fácil llegar a pie desde los aparcamientos cercanos a la zona natural protegida, con un terreno llano ideal para transportar equipo pesado y carros de pesca."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Predomina la arena fina y clara con una batimetría muy suave, por lo que hay que lanzar lejos para ganar profundidad, encontrando pequeñas manchas de Posidonia a más de 100 metros."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Dorada, Sargo, Salpa, Herrera, Lubina, Breca / Pajel"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Surfcasting clásico (preferiblemente de noche o en meses de invierno para evitar la afluencia de bañistas)"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Noche, Atardecer"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/cap-de-ses-salines",
+            "@type": "Place",
+            "name": "Cap de ses Salines",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Santanyí",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.2646,
+                "longitude": 3.0545
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/salines-1.webp",
+                "https://www.pescamallorca.online/assets/img/spots/todos/salines-2.webp"
+            ],
+            "keywords": "Zona de pesca, Acceso medio, Corrientes fuertes, Fondo mixto, Espuma",
+            "description": "El punto más meridional de Mallorca, famoso por sus fuertes corrientes que atraen a numerosos depredadores costeros.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Se recomienda llegar muy pronto para aparcar junto al faro y caminar con precaución por la afilada costa rocosa buscando el mejor puesto."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Presenta una plataforma rocosa superficial que da paso a un fondo mixto de grandes bloques de piedra y extensas praderas de Posidonia."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Sargo, Dorada, Dentón, Oblada, Llampuga, Serviola, Espetón / Barracuda, Cabracho (Cap-roig)"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Spinning ligero/medio, Pesca a boya"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Amanecer, Día"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/port-soller-costa-norte",
+            "@type": "Place",
+            "name": "Puerto de Sóller y Costa Norte (Tramuntana)",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Sóller",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.796,
+                "longitude": 2.6891
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/puerto-soller-1.jpg",
+                "https://www.pescamallorca.online/assets/img/spots/todos/puerto-soller-2.jpg"
+            ],
+            "keywords": "Zona de pesca, Acceso medio, Fondo rocoso, Pesca técnica, Acantilados",
+            "description": "La costa norte de Mallorca, caracterizada por acantilados que caen directamente a gran profundidad y fondos rocosos. Es la zona más técnica de la isla, orientada a especies de roca y cefalópodos.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Acceso principalmente desde embarcación. Desde costa, los puntos más productivos requieren descender por senderos en la Serra de Tramuntana, con alta dificultad técnica."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Acantilados sumergidos con caídas abruptas a gran profundidad a poca distancia de la orilla. Fondos rocosos, coralígeno y grutas submarinas."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Mero, Cabracho (Cap-roig), Serrano, Dentón, Pez de San Pedro, Congrio, Morena, Bonito, Jurel"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Pesca a fondo, Jigging, Rockfishing pesado"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Amanecer, Día"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/bahia-alcudia-pollenca",
+            "@type": "Place",
+            "name": "Bahía de Alcúdia y Port de Pollença",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Alcúdia / Pollença",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.838,
+                "longitude": 3.12
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/pollensa-1.jpg",
+                "https://www.pescamallorca.online/assets/img/spots/todos/pollensa-2.jpg"
+            ],
+            "keywords": "Zona de pesca, Acceso fácil, Fondo arenoso, Posidonia, Surfcasting, Bahía cerrada",
+            "description": "El norte de Mallorca ofrece bahías cerradas con fondos predominantemente arenosos y praderas de Posidonia oceánica. Zona ideal para la pesca desde la costa con técnicas de surfcasting.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Acceso sencillo desde múltiples puntos de la bahía. Puntos como Sa Bassa Blanca son viables para el surfcasting con buen aparcamiento disponible."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Fondos predominantemente arenosos con extensas praderas de Posidonia oceánica. Batimetría suave y progresiva, ideal para el surfcasting de larga distancia."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Dorada, Sargo, Salpa, Lubina, Herrera, Breca / Pajel, Raor / Galán"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Surfcasting clásico, Pesca a fondo con cebo natural"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Noche, Atardecer, Amanecer"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/cala-rajada-levante",
+            "@type": "Place",
+            "name": "Cala Rajada y Litoral Sureste",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Capdepera",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.7147,
+                "longitude": 3.4607
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/cala-ratjada-1.jpg",
+                "https://www.pescamallorca.online/assets/img/spots/todos/cala-ratjada-2.jpg"
+            ],
+            "keywords": "Zona de pesca, Acceso medio, Pesca de altura, Canal de Menorca, Túnidos, Acantilados",
+            "description": "Situada en el extremo oriental de la isla, su proximidad al canal de Menorca la convierte en un punto estratégico para la pesca de altura y de acantilado.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Desde embarcación: acceso al canal de Menorca. Desde costa: los acantilados ofrecen buenos puntos de pesca a boya con acceso por senderos del litoral."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Fondos mixtos de roca y arena en la costa. En el canal de Menorca, aguas profundas con presencia de corrientes y paso de especies pelágicas."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Llampuga, Dentón, Sargo, Oblada, Atún Rojo, Bonito, Bacoreta, Serviola, Espetón / Barracuda"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Curricán de altura (desde embarcación), Pesca a boya desde acantilado, Jigging"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Amanecer, Día"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/bahia-palma-andratx",
+            "@type": "Place",
+            "name": "Bahía de Palma y Suroeste (Port d'Andratx)",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Palma / Andratx",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.535,
+                "longitude": 2.55
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/bahia-palma-1.jpg",
+                "https://www.pescamallorca.online/assets/img/spots/todos/bahia-palma-2.jpg"
+            ],
+            "keywords": "Zona de pesca, Acceso fácil, Diques y escolleras, Fondo mixto, Espáridos",
+            "description": "Zona de fácil acceso con múltiples puntos de pesca en diques y escolleras. La pesca es muy popular en las inmediaciones de los diques portuarios, respetando siempre la señalización náutica.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Acceso muy fácil desde múltiples puntos urbanos y paseos marítimos. Hay que respetar la señalización y no pescar dentro de las instalaciones portuarias operativas ni en zonas balizadas para el baño."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Fondos mixtos de roca y arena en los alrededores de diques y escolleras, con presencia de posidonia en zonas más alejadas."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Sargo, Oblada, Serrano, Salpa, Jurel, Caballa, Lubina"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Spinning ligero, Pesca a boya, Pesca a fondo desde dique"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Día, Atardecer, Noche"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/reserva-marina-llevant",
+            "@type": "Place",
+            "name": "Reserva Marina de Llevant de Mallorca",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Artà / Capdepera",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.771,
+                "longitude": 3.328
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/llevant-1.jpg",
+                "https://www.pescamallorca.online/assets/img/spots/todos/llevant-2.webp"
+            ],
+            "keywords": "Reserva Marina, Veda absoluta, Pesca restringida, Noreste, Alta protección",
+            "description": "Ubicada en el noreste. Cuenta con áreas de veda absoluta y zonas donde la pesca recreativa está restringida a días concretos (generalmente martes, jueves, sábados y domingos).",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Acceso regulado. Es imperativo consultar el mapa del Govern para no pescar en áreas de veda integral."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Roca escarpada, praderas de posidonia y coralígeno."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Mero, Dentón, Sargo, Serviola, Llampuga, Cabracho (Cap-roig), Corvallo"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Jigging, Pesca a fondo, Spinning pesado (en días hábiles)"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Días hábiles (Martes, Jueves, Sábados, Domingos)"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/reserva-marina-migjorn",
+            "@type": "Place",
+            "name": "Reserva Marina del Migjorn",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Llucmajor / Santanyí",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.317,
+                "longitude": 2.924
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/migjorn-1.webp",
+                "https://www.pescamallorca.online/assets/img/spots/todos/migjorn-2.jpg"
+            ],
+            "keywords": "Reserva Marina, Cap Blanc, Cap de Ses Salines, Sur, Pesca regulada",
+            "description": "Abarca el sur de la isla, desde Cap Blanc hasta Cap de Ses Salines. Destaca por sus acantilados y fondos mixtos repletos de vida.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Acceso medio a través de caminos litorales. Se deben revisar las normativas del Govern para las zonas y días de pesca."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Fondos mixtos, grandes bloques de piedra y extensas praderas de Posidonia."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Dentón, Sargo, Dorada, Llampuga, Serviola, Oblada, Cabracho (Cap-roig), Mero"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Spinning, Rockfishing, Pesca a fondo"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Amanecer, Día"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/reserva-marina-toro-malgrats",
+            "@type": "Place",
+            "name": "Isla del Toro y las Islas Malgrats",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Calvià",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.467,
+                "longitude": 2.473
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/toro-1.jpg",
+                "https://www.pescamallorca.online/assets/img/spots/todos/toro-2.webp"
+            ],
+            "keywords": "Reserva Marina, Alta protección, Veda estival, El Toro, Malgrats",
+            "description": "Zonas de alta protección. En El Toro y Malgrats la pesca submarina está estrictamente prohibida. La pesca desde embarcación tiene una veda que abarca normalmente los meses de verano (permitida de octubre a abril con restricciones).",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Principalmente desde embarcación (regulada y con veda en verano)."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Caídas pronunciadas, fondos rocosos y coralígeno profundo."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Mero, Dentón, Serviola, Llampuga, Bonito, Espetón / Barracuda, Corvallo"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Jigging, Pesca a fondo (solo de Octubre a Abril en zonas permitidas)"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Invierno (Octubre a Abril)"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.pescamallorca.online/zonas/cala-dor-sureste",
+            "@type": "Place",
+            "name": "Cala d'Or y Litoral Sureste",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Santanyí / Felanitx",
+                "addressRegion": "Illes Balears"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.373,
+                "longitude": 3.232
+            },
+            "image": [
+                "https://www.pescamallorca.online/assets/img/spots/todos/or-1.webp",
+                "https://www.pescamallorca.online/assets/img/spots/todos/or-2.jpg"
+            ],
+            "keywords": "Cala Gran, Cala Ferrera, Fondo mixto, Espáridos, Sureste",
+            "description": "Áreas como Cala Gran y Cala Ferrera presentan fondos mixtos que atraen a diversas especies de espárridos. La pesca a corcheo y el spinning ligero son efectivos desde las rocas exteriores de las calas.",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "Acceso",
+                    "value": "Fácil acceso a pie por zonas urbanizadas y caminos naturales hacia las rocas exteriores."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Fondo Marino",
+                    "value": "Fondos mixtos de arena, rocas y algas."
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Especies Frecuentes",
+                    "value": "Sargo, Dorada, Oblada, Salpa, Herrera, Breca / Pajel, Lubina, Raor / Galán"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Técnicas Recomendadas",
+                    "value": "Corcheo, Spinning ligero, Surfcasting suave"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "name": "Momento del Día",
+                    "value": "Atardecer, Noche"
+                }
+            ]
+        }
+    ]
+}

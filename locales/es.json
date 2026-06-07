@@ -1,0 +1,372 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "featured": "Destacadas",
+    "nearby": "Cercanas",
+    "map": "Mapa",
+    "explore": "Explorar",
+    "favorites": "Favoritas",
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión",
+    "profile": "Mi perfil",
+    "search": "Buscar cala...",
+    "team": "Autores",
+    "support": "Soporte"
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "p1": "En Mallorcalas respetamos tu privacidad. Esta web utiliza <strong class=\"text-on-surface\">almacenamiento local</strong>, tecnologías integradas en tu navegador, que son estrictamente necesarias para el correcto funcionamiento de la plataforma.",
+    "p2": "<strong class=\"text-on-surface\">¿Para qué usamos estos datos?</strong>",
+    "l1": "Para recordar tus preferencias visuales (modo claro/oscuro) y de idioma.",
+    "l2": "Para mantener tu sesión de usuario iniciada de forma segura si decides acceder con tu cuenta de Google.",
+    "l3": "Para almacenar temporalmente información de las playas y acelerar los tiempos de carga, reduciendo el consumo de datos.",
+    "p3": "<strong class=\"text-on-surface\">Cero Rastreo Publicitario</strong><br>No utilizamos cookies de terceros, píxeles de seguimiento ni herramientas de analítica para rastrear tu navegación. La información almacenada se queda exclusivamente en tu dispositivo local.",
+    "p4": "Al utilizar esta plataforma, aceptas el uso de estas tecnologías puramente funcionales y necesarias."
+  },
+  "projectInfo": {
+    "title": "Información del Proyecto",
+    "p1": "Esta plataforma es un <strong>proyecto académico y experimental</strong> creado con fines educativos. Su objetivo es demostrar buenas prácticas de diseño web, desarrollo front-end e integración de herramientas modernas de mapas y climatología.",
+    "p2": "Los datos sobre las calas, los servicios y la meteorología no provienen de una entidad oficial ni pretenden ser una guía definitiva o profesional.",
+    "p3": "Para información oficial sobre el estado del mar, accesibilidad en tiempo real o normativas locales, por favor consulta fuentes gubernamentales o los ayuntamientos de las Islas Baleares."
+  },
+  "hero": {
+    "title": "Explora las playas y calas de Mallorca",
+    "subtitle": "Descubre las joyas ocultas de la isla"
+  },
+  "featured": {
+    "title": "Playas destacadas",
+    "subtitle": "Las playas mejor puntuadas por la comunidad."
+  },
+  "nearby": {
+    "title": "Playas cerca de ti",
+    "subtitle": "Según tu ubicación actual.",
+    "locating": "Localizando tu posición...",
+    "error": "No se pudo obtener tu ubicación.",
+    "denied": "Permiso de ubicación denegado.",
+    "fallback": "Mostrando distancias aproximadas."
+  },
+  "explore": {
+    "title": "Explora Mallorca",
+    "subtitle": "Descubre las calas más escondidas del Mediterráneo.",
+    "sortBy": "Ordenar por:",
+    "rating": "Valoración",
+    "distance": "Distancia",
+    "noResults": "No se encontraron calas con estos filtros.",
+    "noResultsTitle": "No hemos encontrado calas",
+    "noResultsDesc": "Prueba a cambiar los filtros o utiliza otros términos de búsqueda.",
+    "result": "resultado",
+    "results": "resultados",
+    "filters": {
+      "title": "Ajustar selección",
+      "zone": "Zona de la isla",
+      "zones": {
+        "norte": "Norte (Tramuntana)",
+        "este": "Este (Llevant)",
+        "sur": "Sur (Migjorn)",
+        "oeste": "Oeste (Palma)"
+      },
+      "entorno": "Entorno",
+      "entornos": {
+        "urbana": "Urbana",
+        "semiurbana": "Semiurbana",
+        "virgen": "Virgen / Remota"
+      },
+      "sustrato": "Tipo de sustrato",
+      "sustratos": {
+        "arena_fina": "Arena fina",
+        "piedras": "Piedras y cantos",
+        "rocosa": "Rocosa"
+      },
+      "dinamica": "Dinámica de olas",
+      "dinamicas": {
+        "disipativa": "Disipativa",
+        "reflectiva": "Reflectiva"
+      },
+      "difficulty": "Dificultad de acceso",
+      "difficulties": {
+        "facil": "Fácil",
+        "media": "Media",
+        "dificil": "Difícil"
+      },
+      "services": "Servicios",
+      "accessible": "Accesible",
+      "family": "Familiar",
+      "restaurant": "Chiringuito",
+      "status": "Estado",
+      "visited": "Visitadas",
+      "notVisited": "No visitadas",
+      "parking": "Aparcamiento"
+    }
+  },
+  "favorites": {
+    "title": "Mis Playas",
+    "subtitle": "Tu colección de tesoros baleares y joyas ocultas a un paso.",
+    "saved": "Calas guardadas",
+    "editCollection": "Editar colección",
+    "empty": "Aún no tienes playas favoritas.",
+    "emptyHint": "Explora el mapa y guarda las que más te gusten.",
+    "addedToast": "Añadida a favoritas",
+    "removedToast": "Eliminada de favoritas",
+    "loginTitle": "Inicia sesión para ver tus favoritas",
+    "loginSubtitle": "Guarda las calas que más te gustan y encúentralas siempre aquí.",
+    "loginGoogle": "Iniciar sesión con Google"
+  },
+  "beach": {
+    "region": "Región de",
+    "reviews": "reseñas",
+    "weather": "Tiempo",
+    "waves": "Oleaje",
+    "sunset": "Puesta de sol",
+    "difficulty": "Dificultad",
+    "howToGet": "Cómo llegar",
+    "loadReviews": "Cargar más reseñas",
+    "writeReview": "Escribe tu reseña",
+    "reviewPlaceholder": "Cuéntanos tu experiencia en esta cala...",
+    "reviewSubmit": "Publicar reseña",
+    "faunaTitle": "Fauna marina en la zona",
+    "faunaSubtitle": "Especies de peces comunes e información del entorno marino",
+    "closestSpot": "Punto de observación más cercano",
+    "seabed": "Fondo marino",
+    "techniques": "Técnicas recomendadas",
+    "idealTime": "Momento ideal",
+    "commonSpecies": "Especies comunes",
+    "noFaunaData": "No hay datos de fauna marina disponibles cerca de esta ubicación.",
+    "listen": "Escuchar descripción",
+    "share": "Compartir",
+    "back": "Volver",
+    "entornoLabel": "Entorno",
+    "sustratoLabel": "Sustrato",
+    "dinamicaLabel": "Dinámica",
+    "aboutCove": "Sobre esta cala",
+    "videoTitle": "Vídeo de la cala",
+    "userReviews": "Reseñas de usuarios",
+    "wind": "Viento",
+    "realtimeData": "🌎 Datos en tiempo real de Open-Meteo",
+    "weatherUnavailable": "Clima no disponible",
+    "weatherErrorDesc": "No se ha podido conectar con el servicio de meteorología en tiempo real.",
+    "beFirstToReview": "Sé el primero en dejar una reseña.",
+    "anonymousUser": "Usuario",
+    "waveTypes": {
+      "muy_bajo": "Muy bajo",
+      "bajo": "Bajo",
+      "medio": "Medio",
+      "alto": "Alto"
+    },
+    "entornos": {
+      "urbana": "Urbana",
+      "semiurbana": "Semiurbana",
+      "virgen": "Virgen / Remota"
+    },
+    "sustratos": {
+      "arena_fina": "Arena fina",
+      "piedras": "Piedras y cantos",
+      "rocosa": "Rocosa"
+    },
+    "dinamicas": {
+      "disipativa": "Disipativa",
+      "reflectiva": "Reflectiva"
+    }
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "register": "Crear cuenta",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "confirmPassword": "Confirmar contraseña",
+    "loginBtn": "Entrar",
+    "registerBtn": "Registrarse",
+    "switchToRegister": "¿No tienes cuenta? Regístrate",
+    "switchToLogin": "¿Ya tienes cuenta? Inicia sesión",
+    "modalTitleLogin": "Accede para guardar tus playas favoritas",
+    "modalTitleRegister": "Crea tu cuenta en Mallorcalas",
+    "orEmail": "O con tu email",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "registerLink": "Regístrate",
+    "loginLink": "Inicia sesión",
+    "nameLabel": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "tu@email.com",
+    "footerNotice": "Al continuar, aceptas que se almacene tu sesión en este dispositivo. Tus datos nunca se envían a ningún servidor propio.",
+    "continueWithGoogle": "Continuar con Google",
+    "closeModal": "Cerrar modal",
+    "errors": {
+      "emailRequired": "El correo es obligatorio",
+      "emailInvalid": "Introduce un correo válido",
+      "passwordRequired": "La contraseña es obligatoria",
+      "passwordShort": "Mínimo 6 caracteres",
+      "nameRequired": "El nombre es obligatorio",
+      "passwordMismatch": "Las contraseñas no coinciden",
+      "userNotFound": "Usuario no encontrado",
+      "wrongPassword": "Contraseña incorrecta",
+      "emailExists": "Este correo ya está registrado",
+      "invalidCredential": "Correo o contraseña incorrectos."
+    },
+    "success": {
+      "registered": "¡Cuenta creada con éxito!",
+      "loggedIn": "¡Bienvenido de vuelta!",
+      "loggedOut": "Sesión cerrada correctamente"
+    }
+  },
+  "toast": {
+    "geolocationError": "No se pudo acceder a tu ubicación",
+    "dataError": "Error al cargar los datos",
+    "weatherError": "No se pudo cargar el tiempo",
+    "favoriteLogin": "Inicia sesión para guardar favoritos",
+    "copied": "Enlace copiado al portapapeles",
+    "offline": "Sin conexión — mostrando datos en caché",
+    "visitedAdd": "Playa marcada como visitada ✅",
+    "visitedRemove": "Playa marcada como no visitada",
+    "locationRequired": "Activa la ubicación para ver las playas cercanas 📍"
+  },
+  "review": {
+    "errors": {
+      "textRequired": "Escribe al menos 20 caracteres",
+      "ratingRequired": "Selecciona una puntuación",
+      "loginRequired": "Debes iniciar sesión para dejar una reseña"
+    },
+    "success": "¡Reseña publicada con éxito!"
+  },
+  "footer": {
+    "rights": "© 2026 Mallorcalas — Editorial Mediterráneo.",
+    "desc": "Creando experiencias digitales premium para exploradores de la isla.",
+    "platform": "Plataforma",
+    "projectInfo": "Información del proyecto",
+    "accessibility": "Controles de accesibilidad",
+    "legal": "Legal",
+    "privacy": "Política de privacidad"
+  },
+  "darkMode": "Modo oscuro",
+  "lightMode": "Modo claro",
+  "team": {
+    "title": "LOS CREADORES",
+    "subtitle": "Tres amantes del Mediterráneo y la tecnología, unidos con un único propósito: llevarte a los rincones más mágicos de nuestra isla.",
+    "roles": {
+      "alejandro_p": "Navegante del Código",
+      "ivan": "Arquitecto de Corrientes",
+      "alejandro_m": "Buscador de Joyas"
+    }
+  },
+  "support": {
+    "title": "Soporte y Atención al Usuario",
+    "subtitle": "Si has descubierto una nueva cala, encuentras algún dato incorrecto o simplemente quieres saludarnos, ¡escríbenos! Juntos mejoramos Mallorcalas cada día.",
+    "cardTitle": "Envíanos tu mensaje",
+    "cardSubtitle": "Tu opinión es clave para mantener nuestra guía viva y actualizada. Cuéntanos qué necesitas o cómo podemos mejorar tu experiencia explorando la isla.",
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "lastname": "Apellidos",
+    "lastnamePlaceholder": "Tus apellidos",
+    "email": "Email",
+    "emailPlaceholder": "nombre@ejemplo.com",
+    "subject": "Asunto",
+    "subjectPlaceholder": "Tema del mensaje",
+    "message": "Mensaje",
+    "messagePlaceholder": "Escribe tu consulta aquí",
+    "sendBtn": "Enviar Mensaje",
+    "success": "¡Mensaje enviado con éxito! Nos pondremos en contacto contigo pronto."
+  },
+  "mapSection": {
+    "subtitle": "Explora todas las calas en el mapa interactivo. Haz clic en un marcador para ver los detalles.",
+    "filters": {
+      "all": "🗺️ Todas",
+      "arena_fina": "🏖️ Arena fina",
+      "piedras": "🗻 Piedras",
+      "rocosa": "⛰️ Rocosa",
+      "easy": "🟢 Fácil acceso",
+      "medium": "🟡 Medio acceso",
+      "hard": "🔴 Difícil acceso"
+    }
+  },
+  "fishing": {
+    "cala-figuera-formentor": {
+      "name": "Cala Figuera",
+      "description": "Impresionante caleta virgen rodeada de acantilados en el extremo norte de la isla, ideal para buscar especies de roca de gran tamaño.",
+      "seabed": "Destaca por su roca escarpada con caídas abruptas que superan los 20 metros a poca distancia de la orilla.",
+      "techniques": "Rockfishing pesado, Shore Jigging, Pesca a fondo con cebo vivo",
+      "species": "Mero, Dentón, Cabracho (Cap-roig), Serrano, Serviola, Congrio, Morena, Espetón / Barracuda"
+    },
+    "playa-de-muro-es-comu": {
+      "name": "Playa de Muro",
+      "description": "Extensa playa de arena blanca y aguas someras en la Bahía de Alcúdia, perfecta para la pesca nocturna de espáridos.",
+      "seabed": "Predomina la arena fina y clara con una batimetría muy suave, por lo que hay que lanzar lejos para ganar profundidad, encontrando pequeñas manchas de Posidonia a más de 100 metros.",
+      "techniques": "Surfcasting clásico (preferiblemente de noche o en meses de invierno para evitar la afluencia de bañistas)",
+      "species": "Dorada, Sargo, Salpa, Herrera, Lubina, Breca / Pajel"
+    },
+    "cap-de-ses-salines": {
+      "name": "Cap de ses Salines",
+      "description": "El punto más meridional de Mallorca, famoso por sus fuertes corrientes que atraen a numerosos depredadores costeros.",
+      "seabed": "Presenta una plataforma rocosa superficial que da paso a un fondo mixto de grandes bloques de piedra y extensas praderas de Posidonia.",
+      "techniques": "Spinning ligero/medio, Pesca a boya",
+      "species": "Sargo, Dorada, Dentón, Oblada, Llampuga, Serviola, Espetón / Barracuda, Cabracho (Cap-roig)"
+    },
+    "port-soller-costa-norte": {
+      "name": "Puerto de Sóller y Costa Norte (Tramuntana)",
+      "description": "La costa norte de Mallorca, caracterizada por acantilados que caen directamente a gran profundidad y fondos rocosos. Es la zona más técnica de la isla, orientada a especies de roca y cefalópodos.",
+      "seabed": "Acantilados sumergidos con caídas abruptas a gran profundidad a poca distancia de la orilla. Fondos rocosos, coralígeno y grutas submarinas.",
+      "techniques": "Pesca a fondo, Jigging, Rockfishing pesado",
+      "species": "Mero, Cabracho (Cap-roig), Serrano, Dentón, Pez de San Pedro, Congrio, Morena, Bonito, Jurel"
+    },
+    "bahia-alcudia-pollenca": {
+      "name": "Bahía de Alcúdia y Port de Pollença",
+      "description": "El norte de Mallorca ofrece bahías cerradas con fondos predominantemente arenosos y praderas de Posidonia oceánica. Zona ideal para la pesca desde la costa con técnicas de surfcasting.",
+      "seabed": "Fondos predominantemente arenosos con extensas praderas de Posidonia oceánica. Batimetría suave y progresiva, ideal para el surfcasting de larga distancia.",
+      "techniques": "Surfcasting clásico, Pesca a fondo con cebo natural",
+      "species": "Dorada, Sargo, Salpa, Lubina, Herrera, Breca / Pajel, Raor / Galán"
+    },
+    "cala-rajada-levante": {
+      "name": "Cala Rajada y Litoral Sureste",
+      "description": "Situada en el extremo oriental de la isla, su proximidad al canal de Menorca la convierte en un punto estratégico para la pesca de altura y de acantilado.",
+      "seabed": "Fondos mixtos de roca y arena en la costa. En el canal de Menorca, aguas profundas con presencia de corrientes y paso de especies pelágicas.",
+      "techniques": "Curricán de altura (desde embarcación), Pesca a boya desde acantilado, Jigging",
+      "species": "Llampuga, Dentón, Sargo, Oblada, Atún Rojo, Bonito, Bacoreta, Serviola, Espetón / Barracuda"
+    },
+    "bahia-palma-andratx": {
+      "name": "Bahía de Palma y Suroeste (Port d'Andratx)",
+      "description": "Zona de fácil acceso con múltiples puntos de pesca en diques y escolleras. La pesca es muy popular en las inmediaciones de los diques portuarios, respetando siempre la señalización náutica.",
+      "seabed": "Fondos mixtos de roca y arena en los alrededores de diques y escolleras, con presencia de posidonia en zonas más alejadas.",
+      "techniques": "Spinning ligero, Pesca a boya, Pesca a fondo desde dique",
+      "species": "Sargo, Oblada, Serrano, Salpa, Jurel, Caballa, Lubina"
+    },
+    "reserva-marina-llevant": {
+      "name": "Reserva Marina de Llevant de Mallorca",
+      "description": "Ubicada en el noreste. Cuenta con áreas de veda absoluta y zonas donde la pesca recreativa está restringida a días concretos (generalmente martes, jueves, sábados y domingos).",
+      "seabed": "Roca escarpada, praderas de posidonia y coralígeno.",
+      "techniques": "Jigging, Pesca a fondo, Spinning pesado (en días hábiles)",
+      "species": "Mero, Dentón, Sargo, Serviola, Llampuga, Cabracho (Cap-roig), Corvallo"
+    },
+    "reserva-marina-migjorn": {
+      "name": "Reserva Marina del Migjorn",
+      "description": "Abarca el sur de la isla, desde Cap Blanc hasta Cap de Ses Salines. Destaca por sus acantilados y fondos mixtos repletos de vida.",
+      "seabed": "Fondos mixtos, grandes bloques de piedra y extensas praderas de Posidonia.",
+      "techniques": "Spinning, Rockfishing, Pesca a fondo",
+      "species": "Dentón, Sargo, Dorada, Llampuga, Serviola, Oblada, Cabracho (Cap-roig), Mero"
+    },
+    "reserva-marina-toro-malgrats": {
+      "name": "Isla del Toro y las Islas Malgrats",
+      "description": "Zonas de alta protección. En El Toro y Malgrats la pesca submarina está estrictamente prohibida. La pesca desde embarcación tiene una veda que abarca normalmente los meses de verano (permitida de octubre a abril con restricciones).",
+      "seabed": "Caídas pronunciadas, fondos rocosos y coralígeno profundo.",
+      "techniques": "Jigging, Pesca a fondo (solo de Octubre a Abril en zonas permitidas)",
+      "species": "Mero, Dentón, Serviola, Llampuga, Bonito, Espetón / Barracuda, Corvallo"
+    },
+    "cala-dor-sureste": {
+      "name": "Cala d'Or y Litoral Sureste",
+      "description": "Áreas como Cala Gran y Cala Ferrera presentan fondos mixtos que atraen a diversas especies de espárridos. La pesca a corcheo y el spinning ligero son efectivos desde las rocas exteriores de las calas.",
+      "seabed": "Fondos mixtos de arena, rocas y algas.",
+      "techniques": "Corcheo, Spinning ligero, Surfcasting suave",
+      "species": "Sargo, Dorada, Oblada, Salpa, Herrera, Breca / Pajel, Lubina, Raor / Galán"
+    }
+  },
+  "weather": {
+    "clear": "Despejado ☀️",
+    "partlyCloudy": "Parcialmente nublado 🌤️",
+    "cloudy": "Nublado ☁️",
+    "fog": "Niebla 🌫️",
+    "drizzle": "Llovizna 🌦️",
+    "rain": "Lluvia 🌧️",
+    "snow": "Nieve ❄️",
+    "showers": "Chubascos 🌦️",
+    "thunderstorm": "Tormenta ⛈️",
+    "variable": "Variable 🌤️"
+  }
+}

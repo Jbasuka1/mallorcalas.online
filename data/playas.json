@@ -1,0 +1,1180 @@
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/cala-varques",
+                       "name":  "Cala Varques",
+                       "description":  "Cala Varques es una de las joyas más vírgenes de Mallorca. Escondida en la costa este, ofrece arena blanca fina y agua tan clara que parece irreal. Rodeada de pinares densos y formaciones rocosas, es un paraíso para quien busca tranquilidad lejos de zonas masificadas.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.499818, 
+                                   "longitude":  3.295466
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Manacor",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/cala-varques/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/cala-varques/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.9,
+                                               "reviewCount":  128,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "cala-varques"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa este"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Media"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "parking"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "east coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Cala Varques is one of the most unspoiled jewels of Mallorca. Tucked away on the east coast, it offers powdery white sand and water so clear it seems unreal. Surrounded by dense pine forests and rock formations, it is a paradise for those seeking tranquility away from crowded areas."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "virgen"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "reflectiva"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/cala-mondrago",
+                       "name":  "Cala Mondragó",
+                       "description":  "Zona de parque natural protegido con dos playas gemelas y aguas turquesas poco profundas, ideal para familias con niños pequeños. Declarada Parque Natural en 1992.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.352124, 
+                                   "longitude":  3.188235
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Santanyí",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/cala-mondrago/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/cala-mondrago/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.7,
+                                               "reviewCount":  312,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "cala-mondrago"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Sureste"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking",
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "Southeast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Protected natural park area with two twin beaches and shallow turquoise waters, ideal for families with small children. Declared a Natural Park in 1992."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "semiurbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/calo-des-moro",
+                       "name":  "Caló des Moro",
+                       "description":  "Impresionante bahía turquesa rodeada de acantilados verticales con vegetación abundante y agua azul profunda. Considerada por muchos la cala más bonita de Mallorca.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.314416,
+                                   "longitude":  3.122278
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Santanyí",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/calo-des-moro/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/calo-des-moro/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  5.0,
+                                               "reviewCount":  241,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "calo-des-moro"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa sur"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Dificil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "parking"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "South coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Stunning turquoise bay surrounded by vertical cliffs with abundant vegetation and deep blue water. Considered by many the most beautiful cove in Mallorca."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "virgen"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "rocosa"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "reflectiva"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/cala-deia",
+                       "name":  "Cala Deià",
+                       "description":  "Playa rocosa con agua azul profunda y casas de pescadores tradicionales encajadas en la ladera de la Sierra de Tramuntana. Un rincón con mucha historia y carácter.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.7484,
+                                   "longitude":  2.6487
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Deià",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/cala-deia/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/cala-deia/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.8,
+                                               "reviewCount":  184,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "cala-deia"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa oeste"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Media"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "parking",
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "west coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Rocky beach with deep blue water and traditional fishermen\u0027s houses embedded in the slope of the Tramuntana Mountains. A corner with a lot of history and character."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "semiurbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "piedras"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "reflectiva"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/es-trenc",
+                       "name":  "Es Trenc",
+                       "description":  "La última gran playa virgen de Mallorca, famosa por sus aguas turquesas de estilo caribeño y sus dunas protegidas. Más de 3 km de arena fina sin urbanizar.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.345608, 
+                                   "longitude":  2.983612
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Campos",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/es-trenc/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/es-trenc/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.6,
+                                               "reviewCount":  423,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "es-trenc"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa sur"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "South coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "The last great unspoilt beach in Mallorca, famous for its Caribbean-style turquoise waters and protected dunes. More than 3 km of undeveloped fine sand."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "virgen"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/sa-calobra",
+                       "name":  "Sa Calobra",
+                       "description":  "Una de las calas más espectaculares de Mallorca, accesible por una legendaria carretera serpenteante o en barco desde Port de Sóller. El Torrente de Pareis desemboca aquí creando una playa de cantos rodados única.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.8512,
+                                   "longitude":  2.7954
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Escorca",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/sa-calobra/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/sa-calobra/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.7,
+                                               "reviewCount":  389,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "sa-calobra"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa noroeste"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Dificil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "Northwest coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "One of the most spectacular coves in Mallorca, accessible by a legendary winding road or by boat from Port de Sóller. The Torrente de Pareis flows here creating a unique pebble beach."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "virgen"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "piedras"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "reflectiva"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/es-caragol",
+                       "name":  "Es Caragol",
+                       "description":  "Una de las playas más vírgenes y difíciles de acceder de Mallorca. Sin servicios y sin carretera, solo se puede llegar a pie o en barca. Recompensa con una de las arenas más blancas y aguas más limpias de la isla.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.278415, 
+                                   "longitude":  3.043431
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Santanyí",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/es-caragol/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/es-caragol/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.9,
+                                               "reviewCount":  142,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "es-caragol"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa sur"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Dificil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "South coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "One of the most virgin and difficult to access beaches in Mallorca. With no services and no road, it can only be reached on foot or by boat. Reward with some of the whitest sand and cleanest water on the island."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "virgen"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/playa-alcudia",
+                       "name":  "Playa de Alcúdia",
+                       "description":  "Con más de 10 km de longitud, es la playa más extensa de Mallorca. Arena fina y dorada, aguas tranquilas y una enorme oferta turística a lo largo del paseo marítimo. Ideal para largas caminatas al amanecer.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.8517,
+                                   "longitude":  3.1278
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Alcúdia",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/playa-alcudia/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/playa-alcudia/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.3,
+                                               "reviewCount":  712,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "playa-alcudia"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa norte"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking",
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "North coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "With more than 10 km in length, it is the longest beach in Mallorca. Fine golden sand, calm waters and a huge tourist offer along the seafront. Ideal for long walks at dawn."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "urbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/playa-muro",
+                       "name":  "Playa de Muro",
+                       "description":  "Playa natural de 6 km incluida en el Parque Natural de la Albufera de Mallorca. Arena blanca fina, aguas poco profundas y entorno de alto valor ecológico con dunas, pinos y la laguna de Sa Albufera.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.806399,
+                                   "longitude":  3.118856
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Muro",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/playa-muro/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/playa-muro/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.4,
+                                               "reviewCount":  488,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "playa-muro"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa norte"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "North coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "6 km natural beach included in the Albufera de Mallorca Natural Park. Fine white sand, shallow waters and an environment of high ecological value with dunes, pine trees and the Sa Albufera lagoon."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "urbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/cala-tuent",
+                       "name":  "Cala Tuent",
+                       "description":  "Cala de cantos rodados oculta en la Sierra de Tramuntana, vecina de Sa Calobra pero mucho más tranquila y difícil de acceder. Rodeada de montañas impresionantes, el contraste entre la sierra y el mar es absolutamente único.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.840009,
+                                   "longitude":  2.775855
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Escorca",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/cala-tuent/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/cala-tuent/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.8,
+                                               "reviewCount":  167,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "cala-tuent"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa noroeste"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Dificil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "Northwest coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Cove of pebbles hidden in the Sierra de Tramuntana, neighboring Sa Calobra but much quieter and difficult to access. Surrounded by impressive mountains, the contrast between the mountains and the sea is absolutely unique."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "virgen"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "piedras"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "reflectiva"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/magaluf",
+                       "name":  "Playa de Magaluf",
+                       "description":  "Una de las playas más famosas y concurridas del Mediterráneo. Arena blanca y aguas azules en una bahía protegida, con una amplia oferta de ocio, restauración y vida nocturna en el paseo marítimo.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.5057,
+                                   "longitude":  2.5399
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Calvià",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/magaluf/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/magaluf/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  3.9,
+                                               "reviewCount":  891,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "magaluf"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa suroeste"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking",
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "Southwest Coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "One of the most famous and busiest beaches in the Mediterranean. White sand and blue waters in a protected bay, with a wide range of leisure, restaurants and nightlife on the seafront."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "urbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/playa-palma",
+                       "name":  "Playa de Palma",
+                       "description":  "Extensa playa urbana de 5 km que conecta Palma con Can Pastilla. La playa más accesible de la isla, con todos los servicios, paseo marítimo animado y fácil acceso desde el centro de Palma en transporte público.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.531120,
+                                   "longitude":  2.726543
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Palma",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/playa-palma/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/playa-palma/2.avif"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.1,
+                                               "reviewCount":  1204,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "playa-palma"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Bahía de Palma"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking",
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "Palm Bay"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Extensive 5 km urban beach that connects Palma with Can Pastilla. The most accessible beach on the island, with all services, a lively promenade and easy access from the center of Palma by public transport."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "urbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/illetes",
+                       "name":  "Platja d\u0027Illetes",
+                       "description":  "Considerada sistemáticamente entre las mejores playas del mundo por Tripadvisor. Arena blanca finísima y aguas color turquesa increíblemente cálidas en una bahía protegida frente a los islotes de la Caleta. Un auténtico paraíso.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.533670, 
+                                   "longitude":  2.588461
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Calvià",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/illetes/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/illetes/2.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/illetes/3.avif",
+                                     "https://www.mallorcalas.online/media/img/playas/illetes/4.avif",
+                                     "https://www.mallorcalas.online/media/img/playas/illetes/5.avif"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.8,
+                                               "reviewCount":  445,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "illetes"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa suroeste"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "restaurante",
+                                                                    "parking"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "Southwest Coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Consistently considered among the best beaches in the world by Tripadvisor. Fine white sand and incredibly warm turquoise waters in a protected bay in front of the islets of La Caleta. A true paradise."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "urbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/santa-ponca",
+                       "name":  "Santa Ponça",
+                       "description":  "Amplia playa de arena dorada en una bahía bien protegida con aguas tranquilas y claras. Una de las zonas turísticas más consolidadas del suroeste de Mallorca, con excelentes instalaciones y un animado paseo marítimo.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.515708,
+                                   "longitude":  2.479611
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Calvià",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/santa-ponca/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/santa-ponca/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.3,
+                                               "reviewCount":  542,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "santa-ponca"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa suroeste"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking",
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "Southwest Coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Wide golden sand beach in a well-protected bay with calm, clear waters. One of the most consolidated tourist areas in the southwest of Mallorca, with excellent facilities and a lively promenade."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "urbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   },
+                   {
+                       "@type":  "Beach",
+                       "@id":  "https://www.mallorcalas.online/playa/porto-cristo",
+                       "name":  "Platja de Porto Cristo",
+                       "description":  "Playa encantadora dentro de la bahía del popular puerto natural de Porto Cristo. Aguas tranquilas y protegidas de color verde esmeralda, con el animado pueblo y el puerto de pescadores como telón de fondo. Puerta de entrada a las famosas Cuevas del Drach.",
+                       "geo":  {
+                                   "@type":  "GeoCoordinates",
+                                   "latitude":  39.5307,
+                                   "longitude":  3.3359
+                               },
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "addressLocality":  "Manacor",
+                                       "addressRegion":  "Illes Balears",
+                                       "addressCountry":  "ES"
+                                   },
+                       "image":  [
+                                     "https://www.mallorcalas.online/media/img/playas/porto-cristo/1.webp",
+                                     "https://www.mallorcalas.online/media/img/playas/porto-cristo/2.webp"
+                                 ],
+                       "aggregateRating":  {
+                                               "@type":  "AggregateRating",
+                                               "ratingValue":  4.3,
+                                               "reviewCount":  287,
+                                               "bestRating":  5,
+                                               "worstRating":  1
+                                           },
+                       "additionalProperty":  [
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "id",
+                                                      "value":  "porto-cristo"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone",
+                                                      "value":  "Costa este"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "access",
+                                                      "value":  "Facil"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "features",
+                                                      "value":  [
+                                                                    "accesible",
+                                                                    "parking",
+                                                                    "restaurante"
+                                                                ]
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "zone_en",
+                                                      "value":  "east coast"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "description_en",
+                                                      "value":  "Charming beach within the bay of the popular natural port of Porto Cristo. Calm, sheltered emerald green waters, with the lively town and fishing port as a backdrop. Gateway to the famous Cuevas del Drach."
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "entorno",
+                                                      "value":  "urbana"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "sustrato",
+                                                      "value":  "arena_fina"
+                                                  },
+                                                  {
+                                                      "@type":  "PropertyValue",
+                                                      "name":  "dinamica",
+                                                      "value":  "disipativa"
+                                                  }
+                                              ]
+                   }
+               ]
+}

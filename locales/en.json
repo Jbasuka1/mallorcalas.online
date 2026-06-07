@@ -1,0 +1,372 @@
+{
+  "nav": {
+    "home": "Home",
+    "featured": "Featured",
+    "nearby": "Nearby",
+    "map": "Map",
+    "explore": "Explore",
+    "favorites": "Favorites",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "profile": "My profile",
+    "search": "Search cove...",
+    "team": "Authors",
+    "support": "Support"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "p1": "At Mallorcalas we respect your privacy. This website uses <strong class=\"text-on-surface\">local storage</strong>, technologies built into your browser, which are strictly necessary for the proper functioning of the platform.",
+    "p2": "<strong class=\"text-on-surface\">What do we use this data for?</strong>",
+    "l1": "To remember your visual preferences (light/dark mode) and language.",
+    "l2": "To keep your user session securely logged in if you decide to access with your Google account.",
+    "l3": "To temporarily store beach information and speed up loading times, reducing data consumption.",
+    "p3": "<strong class=\"text-on-surface\">Zero Ad Tracking</strong><br>We do not use third-party cookies, tracking pixels, or analytics tools to track your browsing. Stored information remains exclusively on your local device.",
+    "p4": "By using this platform, you agree to the use of these purely functional and necessary technologies."
+  },
+  "projectInfo": {
+    "title": "Project Information",
+    "p1": "This platform is an <strong>experimental academic project</strong> created for educational purposes. Its goal is to demonstrate best practices in web design, front-end development, and the integration of modern map and weather tools.",
+    "p2": "Data regarding beaches, services, and meteorology does not come from an official entity and is not intended to be a definitive or professional guide.",
+    "p3": "For official information on sea conditions, real-time accessibility, or local regulations, please consult government sources or the municipalities of the Balearic Islands."
+  },
+  "hero": {
+    "title": "Explore the beaches and coves of Mallorca",
+    "subtitle": "Discover the hidden gems of the island"
+  },
+  "featured": {
+    "title": "Featured Beaches",
+    "subtitle": "The highest-rated beaches by the community."
+  },
+  "nearby": {
+    "title": "Beaches near you",
+    "subtitle": "Based on your current location.",
+    "locating": "Finding your location...",
+    "error": "Could not get your location.",
+    "denied": "Location permission denied.",
+    "fallback": "Showing approximate distances."
+  },
+  "explore": {
+    "title": "Explore Mallorca",
+    "subtitle": "Discover the most hidden coves of the Mediterranean.",
+    "sortBy": "Sort by:",
+    "rating": "Rating",
+    "distance": "Distance",
+    "noResults": "No coves found with these filters.",
+    "noResultsTitle": "No coves found",
+    "noResultsDesc": "Try changing the filters or using different search terms.",
+    "result": "result",
+    "results": "results",
+    "filters": {
+      "title": "Adjust selection",
+      "zone": "Island zone",
+      "zones": {
+        "norte": "North (Tramuntana)",
+        "este": "East (Llevant)",
+        "sur": "South (Migjorn)",
+        "oeste": "West (Palma)"
+      },
+      "entorno": "Setting",
+      "entornos": {
+        "urbana": "Urban",
+        "semiurbana": "Semi-urban",
+        "virgen": "Wild / Remote"
+      },
+      "sustrato": "Beach substrate",
+      "sustratos": {
+        "arena_fina": "Fine sand",
+        "piedras": "Pebbles",
+        "rocosa": "Rocky"
+      },
+      "dinamica": "Wave dynamics",
+      "dinamicas": {
+        "disipativa": "Dissipative",
+        "reflectiva": "Reflective"
+      },
+      "difficulty": "Access difficulty",
+      "difficulties": {
+        "facil": "Easy",
+        "media": "Medium",
+        "dificil": "Hard"
+      },
+      "services": "Services",
+      "accessible": "Accessible",
+      "family": "Family",
+      "restaurant": "Beach bar",
+      "status": "Status",
+      "visited": "Visited",
+      "notVisited": "Not visited",
+      "parking": "Parking"
+    }
+  },
+  "favorites": {
+    "title": "My Beaches",
+    "subtitle": "Your collection of Balearic treasures and hidden gems at hand.",
+    "saved": "Saved coves",
+    "editCollection": "Edit collection",
+    "empty": "You have no favorite beaches yet.",
+    "emptyHint": "Explore the map and save the ones you like most.",
+    "addedToast": "Added to favorites",
+    "removedToast": "Removed from favorites",
+    "loginTitle": "Sign in to view your favorites",
+    "loginSubtitle": "Save the coves you like the most and always find them here.",
+    "loginGoogle": "Sign in with Google"
+  },
+  "beach": {
+    "region": "Region of",
+    "reviews": "reviews",
+    "weather": "Weather",
+    "waves": "Waves",
+    "sunset": "Sunset",
+    "difficulty": "Difficulty",
+    "howToGet": "How to get there",
+    "loadReviews": "Load more reviews",
+    "writeReview": "Write your review",
+    "reviewPlaceholder": "Tell us about your experience at this cove...",
+    "reviewSubmit": "Publish review",
+    "faunaTitle": "Marine Fauna in the Area",
+    "faunaSubtitle": "Common fish species and seabed environment information",
+    "closestSpot": "Closest marine observation spot",
+    "seabed": "Seabed",
+    "techniques": "Recommended techniques",
+    "idealTime": "Ideal time",
+    "commonSpecies": "Common species",
+    "noFaunaData": "No marine fauna data available near this location.",
+    "listen": "Listen to description",
+    "share": "Share",
+    "back": "Back",
+    "entornoLabel": "Setting",
+    "sustratoLabel": "Substrate",
+    "dinamicaLabel": "Dynamics",
+    "aboutCove": "About this cove",
+    "videoTitle": "Cove Video",
+    "userReviews": "User reviews",
+    "wind": "Wind",
+    "realtimeData": "🌎 Real-time data from Open-Meteo",
+    "weatherUnavailable": "Weather unavailable",
+    "weatherErrorDesc": "Could not connect to the real-time weather service.",
+    "beFirstToReview": "Be the first to leave a review.",
+    "anonymousUser": "User",
+    "waveTypes": {
+      "muy_bajo": "Very low",
+      "bajo": "Low",
+      "medio": "Medium",
+      "alto": "High"
+    },
+    "entornos": {
+      "urbana": "Urban",
+      "semiurbana": "Semi-urban",
+      "virgen": "Wild / Remote"
+    },
+    "sustratos": {
+      "arena_fina": "Fine sand",
+      "piedras": "Pebbles",
+      "rocosa": "Rocky"
+    },
+    "dinamicas": {
+      "disipativa": "Dissipative",
+      "reflectiva": "Reflective"
+    }
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Create account",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Full name",
+    "confirmPassword": "Confirm password",
+    "loginBtn": "Sign in",
+    "registerBtn": "Register",
+    "switchToRegister": "No account? Register",
+    "switchToLogin": "Already have an account? Sign in",
+    "modalTitleLogin": "Sign in to save your favorite beaches",
+    "modalTitleRegister": "Create your account on Mallorcalas",
+    "orEmail": "Or with your email",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "registerLink": "Register",
+    "loginLink": "Sign in",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@email.com",
+    "footerNotice": "By continuing, you agree that your session is stored on this device. Your data is never sent to any server of our own.",
+    "continueWithGoogle": "Continue with Google",
+    "closeModal": "Close modal",
+    "errors": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter a valid email",
+      "passwordRequired": "Password is required",
+      "passwordShort": "Minimum 6 characters",
+      "nameRequired": "Name is required",
+      "passwordMismatch": "Passwords do not match",
+      "userNotFound": "User not found",
+      "wrongPassword": "Wrong password",
+      "emailExists": "This email is already registered",
+      "invalidCredential": "Incorrect email or password."
+    },
+    "success": {
+      "registered": "Account created successfully!",
+      "loggedIn": "Welcome back!",
+      "loggedOut": "Signed out successfully"
+    }
+  },
+  "toast": {
+    "geolocationError": "Could not access your location",
+    "dataError": "Error loading data",
+    "weatherError": "Could not load weather",
+    "favoriteLogin": "Sign in to save favorites",
+    "copied": "Link copied to clipboard",
+    "offline": "Offline — showing cached data",
+    "visitedAdd": "Beach marked as visited ✅",
+    "visitedRemove": "Beach marked as not visited",
+    "locationRequired": "Activate location to see nearby beaches 📍"
+  },
+  "review": {
+    "errors": {
+      "textRequired": "Write at least 20 characters",
+      "ratingRequired": "Select a rating",
+      "loginRequired": "You must sign in to leave a review"
+    },
+    "success": "Review published successfully!"
+  },
+  "footer": {
+    "rights": "© 2026 Mallorcalas — Mediterranean Editorial.",
+    "desc": "Creating premium digital experiences for island explorers.",
+    "platform": "Platform",
+    "projectInfo": "Project information",
+    "accessibility": "Accessibility controls",
+    "legal": "Legal",
+    "privacy": "Privacy policy"
+  },
+  "darkMode": "Dark mode",
+  "lightMode": "Light mode",
+  "team": {
+    "title": "THE CREATORS",
+    "subtitle": "Three lovers of the Mediterranean and technology, united with a single purpose: to take you to the most magical corners of our island.",
+    "roles": {
+      "alejandro_p": "Navigator of Code",
+      "ivan": "Architect of Currents",
+      "alejandro_m": "Seeker of Gems"
+    }
+  },
+  "support": {
+    "title": "Support & User Care",
+    "subtitle": "If you've discovered a new cove, spotted incorrect data, or just want to say hi, drop us a line! Together we make Mallorcalas better every day.",
+    "cardTitle": "Send us your message",
+    "cardSubtitle": "Your feedback is key to keeping our guide alive and updated. Let us know what you need or how we can improve your island exploring experience.",
+    "name": "First Name",
+    "namePlaceholder": "Your name",
+    "lastname": "Last Name",
+    "lastnamePlaceholder": "Your last name",
+    "email": "Email",
+    "emailPlaceholder": "name@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "Subject of your message",
+    "message": "Message",
+    "messagePlaceholder": "Write your query here",
+    "sendBtn": "Send Message",
+    "success": "Message sent successfully! We will get in touch with you soon."
+  },
+  "mapSection": {
+    "subtitle": "Explore all the coves on the interactive map. Click on a marker to view details.",
+    "filters": {
+      "all": "🗺️ All",
+      "arena_fina": "🏖️ Fine sand",
+      "piedras": "🗻 Pebbles",
+      "rocosa": "⛰️ Rocky",
+      "easy": "🟢 Easy access",
+      "medium": "🟡 Medium access",
+      "hard": "🔴 Hard access"
+    }
+  },
+  "fishing": {
+    "cala-figuera-formentor": {
+      "name": "Cala Figuera",
+      "description": "Impressive pristine cove surrounded by cliffs at the northern end of the island, ideal for seeking large rock species.",
+      "seabed": "Stands out for its steep rock with sharp drops exceeding 20 meters at a short distance from the shore.",
+      "techniques": "Heavy rockfishing, Shore Jigging, Bottom fishing with live bait",
+      "species": "Grouper, Dentex, Scorpionfish, Comber, Amberjack, Conger Eel, Moray Eel, Barracuda"
+    },
+    "playa-de-muro-es-comu": {
+      "name": "Playa de Muro",
+      "description": "Extensive white sand beach and shallow waters in the Bay of Alcúdia, perfect for night fishing of sparids.",
+      "seabed": "Fine and clear sand predominates with a very gentle bathymetry, so you have to cast far to gain depth, finding small Posidonia patches more than 100 meters away.",
+      "techniques": "Classic surfcasting (preferably at night or in winter months to avoid beachgoers)",
+      "species": "Gilthead Seabream, White Seabream, Salema, Sand Steenbras, European Seabass, Common Pandora"
+    },
+    "cap-de-ses-salines": {
+      "name": "Cap de ses Salines",
+      "description": "The southernmost point of Mallorca, famous for its strong currents that attract numerous coastal predators.",
+      "seabed": "Features a shallow rocky platform that gives way to a mixed seabed of large stone blocks and extensive Posidonia meadows.",
+      "techniques": "Light/medium spinning, Float fishing",
+      "species": "White Seabream, Gilthead Seabream, Dentex, Saddled Seabream, Dorado/Mahi-Mahi, Amberjack, Barracuda, Scorpionfish"
+    },
+    "port-soller-costa-norte": {
+      "name": "Port de Sóller and North Coast (Tramuntana)",
+      "description": "The north coast of Mallorca, characterized by cliffs falling directly to great depths and rocky seabeds. It is the most technical area of the island, targeting rock species and cephalopods.",
+      "seabed": "Submerged cliffs with abrupt drops to great depths close to the shore. Rocky, coralligenous seabeds and underwater caves.",
+      "techniques": "Bottom fishing, Jigging, Heavy rockfishing",
+      "species": "Grouper, Scorpionfish, Comber, Dentex, John Dory, Conger Eel, Moray Eel, Bonito, Horse Mackerel"
+    },
+    "bahia-alcudia-pollenca": {
+      "name": "Bay of Alcúdia and Port de Pollença",
+      "description": "The north of Mallorca offers closed bays with predominantly sandy bottoms and Posidonia oceanica meadows. An ideal area for fishing from the shore with surfcasting techniques.",
+      "seabed": "Predominantly sandy bottoms with extensive Posidonia oceanica meadows. Gentle and progressive bathymetry, ideal for long-distance surfcasting.",
+      "techniques": "Classic surfcasting, Bottom fishing with natural bait",
+      "species": "Gilthead Seabream, White Seabream, Salema, European Seabass, Sand Steenbras, Common Pandora, Pearly Razorfish"
+    },
+    "cala-rajada-levante": {
+      "name": "Cala Rajada and Southeast Coast",
+      "description": "Located at the eastern end of the island, its proximity to the Menorca channel makes it a strategic spot for deep sea and cliff fishing.",
+      "seabed": "Mixed sand and rock bottoms on the coast. In the Menorca channel, deep waters with currents and passing pelagic species.",
+      "techniques": "Deep sea trolling (from boat), Float fishing from cliff, Jigging",
+      "species": "Dorado/Mahi-Mahi, Dentex, White Seabream, Saddled Seabream, Bluefin Tuna, Bonito, Little Tunny, Amberjack, Barracuda"
+    },
+    "bahia-palma-andratx": {
+      "name": "Bay of Palma and Southwest (Port d'Andratx)",
+      "description": "Easily accessible area with multiple fishing spots on dikes and breakwaters. Fishing is very popular near port dikes, always respecting nautical signs.",
+      "seabed": "Mixed rock and sand seabeds around dikes and breakwaters, with posidonia present in further areas.",
+      "techniques": "Light spinning, Float fishing, Bottom fishing from dike",
+      "species": "White Seabream, Saddled Seabream, Comber, Salema, Horse Mackerel, Mackerel, European Seabass"
+    },
+    "reserva-marina-llevant": {
+      "name": "Llevant de Mallorca Marine Reserve",
+      "description": "Located in the northeast. It features absolute ban areas and zones where recreational fishing is restricted to specific days (usually Tuesdays, Thursdays, Saturdays, and Sundays).",
+      "seabed": "Steep rock, posidonia meadows, and coralligenous bottom.",
+      "techniques": "Jigging, Bottom fishing, Heavy spinning (on permitted days)",
+      "species": "Grouper, Dentex, White Seabream, Amberjack, Dorado/Mahi-Mahi, Scorpionfish, Brown Meagre"
+    },
+    "reserva-marina-migjorn": {
+      "name": "Migjorn Marine Reserve",
+      "description": "Covers the south of the island, from Cap Blanc to Cap de Ses Salines. Renowned for its cliffs and mixed seabeds full of life.",
+      "seabed": "Mixed seabeds, large stone blocks, and extensive Posidonia meadows.",
+      "techniques": "Spinning, Rockfishing, Bottom fishing",
+      "species": "Dentex, White Seabream, Gilthead Seabream, Dorado/Mahi-Mahi, Amberjack, Saddled Seabream, Scorpionfish, Grouper"
+    },
+    "reserva-marina-toro-malgrats": {
+      "name": "El Toro Island and Malgrats Islands Marine Reserve",
+      "description": "High-protection zones. In El Toro and Malgrats, spearfishing is strictly prohibited. Boat fishing has a ban usually spanning summer months (permitted from October to April with restrictions).",
+      "seabed": "Pronounced drops, rocky bottoms, and deep coralligenous.",
+      "techniques": "Jigging, Bottom fishing (only from October to April in permitted areas)",
+      "species": "Grouper, Dentex, Amberjack, Dorado/Mahi-Mahi, Bonito, Barracuda, Brown Meagre"
+    },
+    "cala-dor-sureste": {
+      "name": "Cala d'Or and Southeast Coast",
+      "description": "Areas like Cala Gran and Cala Ferrera present mixed bottoms that attract various species of sparids. Float fishing and light spinning are effective from the outer rocks of the coves.",
+      "seabed": "Mixed bottoms of sand, rocks, and seaweed.",
+      "techniques": "Float fishing, Light spinning, Gentle surfcasting",
+      "species": "White Seabream, Gilthead Seabream, Saddled Seabream, Salema, Sand Steenbras, Common Pandora, European Seabass, Pearly Razorfish"
+    }
+  },
+  "weather": {
+    "clear": "Clear sky ☀️",
+    "partlyCloudy": "Partly cloudy 🌤️",
+    "cloudy": "Cloudy ☁️",
+    "fog": "Fog 🌫️",
+    "drizzle": "Drizzle 🌦️",
+    "rain": "Rain 🌧️",
+    "snow": "Snow ❄️",
+    "showers": "Showers 🌦️",
+    "thunderstorm": "Thunderstorm ⛈️",
+    "variable": "Variable 🌤️"
+  }
+}

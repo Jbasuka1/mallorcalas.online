@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#005e97" />
+
+  <!-- SEO Meta Tags -->
+  <title>Mallorcalas | Descubre las mejores playas y calas de Mallorca</title>
+  <meta name="description"
+    content="Explora las mejores playas y calas de Mallorca. Información en tiempo real del tiempo, acceso, aparcamiento y más. Tu guía definitiva de la costa balear." />
+  <meta name="keywords"
+    content="playas Mallorca, calas Mallorca, turismo Mallorca, Mediterráneo, Baleares, playa, cala" />
+  <meta name="author" content="Alejandro Masmiquel, Ivan Moreno, Carlos Pizzi" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.mallorcalas.online/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mallorcalas | Playas y Calas de Mallorca" />
+  <meta property="og:description"
+    content="Tu guía definitiva para explorar las playas y calas más espectaculares de Mallorca." />
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:url" content="https://www.mallorcalas.online/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Mallorcalas" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mallorcalas | Playas y Calas de Mallorca" />
+  <meta name="twitter:description"
+    content="Tu guía definitiva para explorar las playas y calas más espectaculares de Mallorca." />
+  <meta name="twitter:image"
+    content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" />
+
+  <link rel="icon" type="image/svg+xml" href="./media/img/icons/icon.svg" />
+  <link rel="alternate icon" href="./media/img/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./media/img/icons/icon.svg" />
+
+  <!-- Preconnect to external resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://unpkg.com" crossorigin />
+
+  <!-- Preload LCP Hero Image for instant above-the-fold render -->
+  <link rel="preload" as="image" imagesrcset="./media/img/playas/cala-varques/movil/1.webp 767w, ./media/img/playas/cala-varques/pc/1.webp 1200w" imagesizes="100vw" fetchpriority="high" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </noscript>
+
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" media="print" onload="this.media='all'" />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  </noscript>
+
+  <!-- Tailwind CSS Compilado Estáticamente -->
+  <link href="./css/tailwind.css" rel="stylesheet" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Mallorcalas",
+    "url": "https://www.mallorcalas.online/",
+    "description": "Guía interactiva de las mejores playas y calas de Mallorca.",
+    "inLanguage": "es",
+    "image": "https://www.mallorcalas.online/media/img/icons/icon-192.png",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Alejandro Masmiquel"
+      },
+      {
+        "@type": "Person",
+        "name": "Ivan Moreno"
+      },
+      {
+        "@type": "Person",
+        "name": "Carlos Pizzi"
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "UIB - Universidad de las Islas Baleares"
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.mallorcalas.online/#explore?q={search_term_string}"
+      },
+      "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": "http://schema.org/True",
+        "valueName": "search_term_string"
+      }
+    }
+  }
+  </script>
+
+  <!-- Leaflet CSS (Deferred) -->
+  <link rel="preload" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></noscript>
+
+  <!-- App Styles -->
+  <link rel="stylesheet" href="./css/styles.css" />
+
+
+
+
+
+</head>
+
+<body class="font-body text-on-surface selection:bg-primary/30 selection:text-primary">
+
+
+
+
+
+  <!-- ══════════════════════════════════════════
+     SHARED TOP NAV
+════════════════════════════════════════════ -->
+  <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md shadow-[0_8px_32px_rgba(0,29,52,0.06)]"
+    role="navigation" aria-label="Navegación principal">
+    <div class="flex justify-between items-center px-6 md:px-8 h-20 max-w-screen-2xl mx-auto">
+      <div class="flex items-center gap-6 md:gap-8">
+        <!-- Logo -->
+        <button data-scroll-target="home" class="text-2xl font-extrabold tracking-tighter font-headline"
+          aria-label="Mallorcalas — Ir al inicio">
+          <span class="text-primary">Mallor</span><span class="text-slate-900">calas</span>
+        </button>
+        <!-- Desktop Nav -->
+        <div id="desktop-nav"
+          class="hidden md:flex gap-4 items-center font-headline text-sm tracking-tight relative pb-2" role="menubar"
+          aria-label="Menú de navegación">
+          <button class="nav-link active" data-nav-page="home" data-scroll-target="home" role="menuitem"
+            data-i18n="nav.home">Inicio</button>
+          <button class="nav-link" data-nav-page="featured" data-scroll-target="featured" role="menuitem"
+            data-i18n="nav.featured">Destacadas</button>
+          <button class="nav-link" data-nav-page="nearby" data-scroll-target="nearby" role="menuitem"
+            data-i18n="nav.nearby">Cercanas</button>
+          <button class="nav-link" data-nav-page="map" data-scroll-target="map" role="menuitem"
+            data-i18n="nav.map">Mapa</button>
+          <button class="nav-link" data-nav-page="explore" data-scroll-target="explore" role="menuitem"
+            data-i18n="nav.explore">Explorar</button>
+          <button class="nav-link" data-nav-page="favorites" data-scroll-target="favorites" role="menuitem"
+            data-i18n="nav.favorites">Favoritas</button>
+          <button class="nav-link" data-nav-page="support" data-scroll-target="support" role="menuitem"
+            data-i18n="nav.support">Soporte</button>
+          <button class="nav-link" data-nav-page="team" data-scroll-target="team" role="menuitem"
+            data-i18n="nav.team">Autores</button>
+          <span id="desktop-nav-indicator" class="nav-indicator" aria-hidden="true"></span>
+        </div>
+      </div>
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2 md:gap-3">
+
+        <!-- Accessibility Controls -->
+        <div
+          class="hidden md:flex items-center gap-1 bg-surface-container-low rounded-full p-1 border border-outline-variant/30">
+          <button id="btn-font-dec"
+            class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
+            title="Disminuir texto">
+            <span class="material-symbols-outlined text-sm">text_decrease</span>
+          </button>
+          <button id="btn-font-inc"
+            class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
+            title="Aumentar texto">
+            <span class="material-symbols-outlined text-sm">text_increase</span>
+          </button>
+        </div>
+
+        <!-- Language toggle -->
+        <button id="lang-toggle"
+          class="w-10 h-10 rounded-full border-2 border-primary/20 hover:border-primary/50 text-primary font-bold text-xs transition-all hover:bg-primary/5"
+          aria-label="Cambiar idioma a inglés" title="Switch to English">
+          EN
+        </button>
+        <!-- Dark mode toggle -->
+        <button id="dark-mode-toggle"
+          class="w-10 h-10 rounded-full border-2 border-primary/10 hover:border-primary/40 transition-all active:scale-95 bg-surface-container-lowest flex items-center justify-center"
+          aria-label="Activar modo oscuro" title="Modo oscuro">
+          <span class="material-symbols-outlined text-outline text-xl">dark_mode</span>
+        </button>
+
+        <!-- Auth: Logout button (shown when authenticated) -->
+        <button id="nav-logout-btn"
+          class="hidden items-center gap-1.5 px-4 py-2 border border-outline-variant text-on-surface-variant rounded-full text-sm font-bold hover:bg-surface-container transition-all active:scale-95"
+          aria-label="Cerrar sesión">
+          <span class="material-symbols-outlined text-sm">logout</span>
+          <span class="hidden md:inline" data-i18n="nav.logout">Salir</span>
+        </button>
+        <!-- Profile icon -->
+        <button id="nav-profile-btn"
+          class="w-10 h-10 rounded-full border-2 border-primary/10 hover:border-primary/40 transition-all active:scale-95 bg-surface-container-lowest flex items-center justify-center"
+          aria-label="Perfil no iniciado">
+          <span class="material-symbols-outlined text-outline text-[28px] leading-none">account_circle</span>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+     VIEW: HOME (#home)
+════════════════════════════════════════════ -->
+  <section id="home" class="page-section">
+    <main id="main-content" class="pt-20">
+
+      <!-- Hero Carousel -->
+      <section class="section-reveal relative h-[calc(100vh-5rem)] overflow-hidden"
+        aria-label="Carrusel de calas destacadas">
+        <div id="home-carousel" class="relative w-full h-full overflow-hidden">
+          <div id="home-carousel-track" class="absolute inset-0">
+            <!-- Static placeholder for the first slide to eliminate LCP delay -->
+            <article class="home-carousel-slide is-active" data-carousel-slide="0">
+              <img 
+                src="./media/img/playas/cala-varques/pc/1.webp" 
+                srcset="./media/img/playas/cala-varques/movil/1.webp 767w, ./media/img/playas/cala-varques/pc/1.webp 1200w" 
+                sizes="100vw" 
+                alt="Cala Varques" 
+                fetchpriority="high" 
+                decoding="sync">
+            </article>
+          </div>
+          <div class="absolute inset-0 bg-black/35 pointer-events-none" aria-hidden="true"></div>
+          <div class="absolute inset-0 z-20 flex items-center justify-center px-6 text-center pointer-events-none">
+            <div class="max-w-4xl">
+              <h1
+                class="text-[#fcf8f0] text-5xl md:text-7xl font-headline font-extrabold tracking-tight leading-tight drop-shadow-[0_8px_24px_rgba(0,0,0,0.35)]"
+                data-i18n="hero.title">
+                Explora las playas y calas de Mallorca
+              </h1>
+              <p class="mt-4 text-white/90 text-lg md:text-2xl font-medium tracking-wide drop-shadow-[0_6px_18px_rgba(0,0,0,0.35)]"
+                data-i18n="hero.subtitle">
+                Descubre las joyas ocultas de la isla
+              </p>
+            </div>
+          </div>
+          <button id="home-carousel-prev" type="button" aria-label="Imagen anterior"
+            class="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-white/20 backdrop-blur-md text-white hover:bg-white hover:text-primary transition-all active:scale-95 flex items-center justify-center">
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+          </button>
+          <button id="home-carousel-next" type="button" aria-label="Imagen siguiente"
+            class="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-white/20 backdrop-blur-md text-white hover:bg-white hover:text-primary transition-all active:scale-95 flex items-center justify-center">
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+          </button>
+          <div id="home-carousel-dots" class="absolute bottom-6 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2"
+            role="tablist" aria-label="Indicadores del carrusel"></div>
+        </div>
+      </section>
+
+      <!-- Playas destacadas -->
+      <section id="featured"
+        class="page-section section-reveal soft-band soft-band-blue max-w-screen-2xl mx-auto px-6 md:px-12 py-24 rounded-[2rem]"
+        aria-labelledby="featured-heading">
+        <div class="flex justify-between items-end mb-12">
+          <div>
+            <h2 id="featured-heading" class="text-4xl font-headline font-extrabold tracking-tight mb-2"
+              data-i18n="featured.title">Playas destacadas</h2>
+            <p class="text-on-surface-variant" data-i18n="featured.subtitle">Las playas mejor puntuadas por la
+              comunidad.</p>
+          </div>
+        </div>
+        <div id="featured-grid" class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]" aria-live="polite">
+          <!-- Rendered dynamically from playas.json -->
+          <div class="md:col-span-12 skeleton h-96 rounded-xl"></div>
+        </div>
+      </section>
+
+      <!-- Playas cerca de ti -->
+      <section id="nearby" class="page-section section-reveal soft-band soft-band-white py-24"
+        aria-labelledby="nearby-heading">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-8 mb-8">
+            <div>
+              <h2 id="nearby-heading" class="text-4xl font-headline font-extrabold tracking-tight mb-2"
+                data-i18n="nearby.title">Playas cerca de ti</h2>
+              <p id="nearby-status" class="text-on-surface-variant" data-i18n="nearby.subtitle">
+                Según tu ubicación actual.
+              </p>
+            </div>
+          </div>
+          <div id="nearby-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8" aria-live="polite">
+            <!-- Rendered dynamically with geolocation -->
+            <div class="skeleton h-72 rounded-xl"></div>
+            <div class="skeleton h-72 rounded-xl hidden sm:block"></div>
+            <div class="skeleton h-72 rounded-xl hidden lg:block"></div>
+            <div class="skeleton h-72 rounded-xl hidden lg:block"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mapa interactivo de Mallorca (Leaflet + OpenStreetMap) -->
+      <section id="map" class="page-section section-reveal soft-band soft-band-blue py-24"
+        aria-labelledby="map-heading">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+          <div class="mb-10">
+            <h2 id="map-heading" class="text-4xl font-headline font-extrabold tracking-tight mb-2" data-i18n="nav.map">
+              Mapa de Mallorca</h2>
+            <p class="text-on-surface-variant" data-i18n="mapSection.subtitle">
+              Explora todas las calas en el mapa interactivo. Haz clic en un marcador para ver los detalles.
+            </p>
+          </div>
+
+          <!-- Map filters bar -->
+          <div class="flex gap-2 flex-wrap mb-6" role="group" aria-label="Filtros del mapa">
+            <button class="map-filter-btn active" data-map-filter="all" aria-pressed="true"
+              data-i18n="mapSection.filters.all">🗺️ Todas</button>
+            <button class="map-filter-btn" data-map-filter="arena_fina" aria-pressed="false"
+              data-i18n="mapSection.filters.arena_fina">🏖️ Arena fina</button>
+            <button class="map-filter-btn" data-map-filter="piedras" aria-pressed="false"
+              data-i18n="mapSection.filters.piedras">🗻 Piedras</button>
+            <button class="map-filter-btn" data-map-filter="rocosa" aria-pressed="false"
+              data-i18n="mapSection.filters.rocosa">⛰️ Rocosa</button>
+            <button class="map-filter-btn" data-map-filter="facil" aria-pressed="false"
+              data-i18n="mapSection.filters.easy">🟢 Fácil</button>
+            <button class="map-filter-btn" data-map-filter="medio" aria-pressed="false"
+              data-i18n="mapSection.filters.medium">🟡 Medio</button>
+            <button class="map-filter-btn" data-map-filter="dificil" aria-pressed="false"
+              data-i18n="mapSection.filters.hard">🔴 Difícil</button>
+          </div>
+
+
+          <!-- Leaflet Map container -->
+          <div class="bg-surface-container-lowest rounded-2xl editorial-shadow overflow-hidden">
+            <div id="leaflet-map" class="w-full rounded-2xl" style="height: 580px;" role="application"
+              aria-label="Mapa interactivo de playas y calas de Mallorca">
+            </div>
+          </div>
+
+          <!-- Beach count indicator -->
+          <p id="map-beach-count" class="text-sm text-on-surface-variant mt-3 text-center" aria-live="polite">
+            Mostrando todas las calas
+          </p>
+        </div>
+      </section>
+
+    </main>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     VIEW: EXPLORE (#explore)
+════════════════════════════════════════════ -->
+  <section id="explore" class="page-section section-reveal soft-band soft-band-white" aria-labelledby="explore-heading">
+    <main class="pt-24 min-h-screen">
+      <div class="max-w-screen-2xl mx-auto px-6 md:px-8 py-8">
+        <!-- Header -->
+        <header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <h2 id="explore-heading"
+              class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface mb-2"
+              data-i18n="explore.title">Explora Mallorca</h2>
+            <p class="text-on-surface-variant max-w-xl text-lg mb-6" data-i18n="explore.subtitle">Descubre las calas más
+              escondidas del Mediterráneo.</p>
+              
+            <!-- Search Bar -->
+            <div class="relative mb-4 max-w-md">
+              <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-lg" aria-hidden="true">search</span>
+              <input id="explore-search-desktop"
+                class="explore-search-input bg-white dark:bg-surface-container border border-outline-variant/30 rounded-full pl-12 pr-4 py-3 text-base focus:ring-2 focus:ring-primary/20 w-full transition-all outline-none shadow-sm"
+                placeholder="Buscar cala..." type="search" aria-label="Buscar cala por nombre o región" autocomplete="off" data-i18n="[placeholder]nav.search" />
+            </div>
+
+            <p id="explore-results-count" class="text-sm text-on-surface-variant mt-1" aria-live="polite"></p>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="text-sm font-label font-bold text-on-surface-variant uppercase tracking-widest"
+              data-i18n="explore.sortBy">Ordenar por:</span>
+            <div class="flex bg-surface-container rounded-full p-1" role="group" aria-label="Opciones de ordenación">
+              <button class="sort-btn px-6 py-2 rounded-full bg-white text-primary font-bold shadow-sm text-sm"
+                data-sort="rating" aria-pressed="true" data-i18n="explore.rating">Valoración</button>
+              <button
+                class="sort-btn px-6 py-2 rounded-full text-on-surface-variant font-medium hover:text-on-surface transition-colors text-sm"
+                data-sort="distance" aria-pressed="false" data-i18n="explore.distance">Distancia</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="flex flex-col lg:flex-row gap-12">
+          <!-- Sidebar Filters -->
+          <aside
+            class="w-full lg:w-72 flex-shrink-0 bg-surface-container-lowest border border-sky-100 rounded-2xl p-6 editorial-shadow self-start"
+            aria-label="Filtros de búsqueda">
+            <button id="mobile-filter-toggle" class="w-full flex items-center justify-between lg:pointer-events-none lg:cursor-default" aria-expanded="false" aria-controls="filter-content">
+              <h3 class="font-headline font-bold text-lg flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">filter_list</span>
+                <span data-i18n="explore.filters.title">Ajustar selección</span>
+              </h3>
+              <span class="material-symbols-outlined lg:hidden transition-transform duration-300" id="mobile-filter-icon">expand_more</span>
+            </button>
+
+            <div id="filter-content" class="hidden lg:block space-y-6 mt-6">
+            <!-- Zone filter -->
+            <fieldset>
+              <legend class="block text-xs font-bold text-outline uppercase tracking-widest mb-3"
+                data-i18n="explore.filters.zone">Zona de la isla</legend>
+              <div class="space-y-2">
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-zone="norte"
+                    aria-label="Filtrar por Norte (Tramuntana)" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="text-sm font-medium" data-i18n="explore.filters.zones.norte">Norte (Tramuntana)</span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-zone="este"
+                    aria-label="Filtrar por Este (Llevant)" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="text-sm font-medium" data-i18n="explore.filters.zones.este">Este (Llevant)</span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-zone="sur"
+                    aria-label="Filtrar por Sur (Migjorn)" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="text-sm font-medium" data-i18n="explore.filters.zones.sur">Sur (Migjorn)</span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-zone="oeste"
+                    aria-label="Filtrar por Oeste (Palma)" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="text-sm font-medium" data-i18n="explore.filters.zones.oeste">Oeste (Palma)</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Entorno filter -->
+            <fieldset>
+              <legend class="block text-xs font-bold text-outline uppercase tracking-widest mb-3"
+                data-i18n="explore.filters.entorno">Entorno</legend>
+              <div class="flex flex-wrap gap-2">
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-entorno="urbana" aria-pressed="false" data-i18n="explore.filters.entornos.urbana">Urbana</button>
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-entorno="semiurbana" aria-pressed="false" data-i18n="explore.filters.entornos.semiurbana">Semiurbana</button>
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-entorno="virgen" aria-pressed="false" data-i18n="explore.filters.entornos.virgen">Virgen / Remota</button>
+              </div>
+            </fieldset>
+
+            <!-- Sustrato filter -->
+            <fieldset>
+              <legend class="block text-xs font-bold text-outline uppercase tracking-widest mb-3"
+                data-i18n="explore.filters.sustrato">Tipo de sustrato</legend>
+              <div class="flex flex-wrap gap-2">
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-sustrato="arena_fina" aria-pressed="false" data-i18n="explore.filters.sustratos.arena_fina">Arena fina</button>
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-sustrato="piedras" aria-pressed="false" data-i18n="explore.filters.sustratos.piedras">Piedras y cantos</button>
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-sustrato="rocosa" aria-pressed="false" data-i18n="explore.filters.sustratos.rocosa">Rocosa</button>
+              </div>
+            </fieldset>
+
+            <!-- Dinamica filter -->
+            <fieldset>
+              <legend class="block text-xs font-bold text-outline uppercase tracking-widest mb-3"
+                data-i18n="explore.filters.dinamica">Dinámica de olas</legend>
+              <div class="flex flex-wrap gap-2">
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-dinamica="disipativa" aria-pressed="false" data-i18n="explore.filters.dinamicas.disipativa">Disipativa</button>
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface text-xs font-semibold hover:border-primary/50 hover:bg-sky-50 transition-colors"
+                  data-filter-dinamica="reflectiva" aria-pressed="false" data-i18n="explore.filters.dinamicas.reflectiva">Reflectiva</button>
+              </div>
+            </fieldset>
+
+            <!-- Difficulty filter -->
+            <fieldset>
+              <legend class="block text-xs font-bold text-outline uppercase tracking-widest mb-3"
+                data-i18n="explore.filters.difficulty">Dificultad de acceso</legend>
+              <div class="space-y-2">
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-difficulty="facil"
+                    aria-label="Filtrar dificultad fácil" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="text-sm font-medium" data-i18n="explore.filters.difficulties.facil">Fácil</span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-difficulty="media"
+                    aria-label="Filtrar dificultad media" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="text-sm font-medium" data-i18n="explore.filters.difficulties.media">Media</span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-difficulty="dificil"
+                    aria-label="Filtrar dificultad difícil" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="text-sm font-medium" data-i18n="explore.filters.difficulties.dificil">Difícil</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Services filter -->
+            <fieldset>
+              <legend class="block text-xs font-bold text-outline uppercase tracking-widest mb-3"
+                data-i18n="explore.filters.services">Servicios</legend>
+              <div class="space-y-2">
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-service="accesible"
+                    aria-label="Filtrar por accesibilidad" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="flex items-center gap-2 text-sm font-medium">
+                    <span class="material-symbols-outlined text-lg text-outline" aria-hidden="true">accessible</span>
+                    <span data-i18n="explore.filters.accessible">Accesible</span>
+                  </span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-service="restaurante"
+                    aria-label="Filtrar por restaurante" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="flex items-center gap-2 text-sm font-medium">
+                    <span class="material-symbols-outlined text-lg text-outline" aria-hidden="true">restaurant</span>
+                    <span data-i18n="explore.filters.restaurant">Chiringuito</span>
+                  </span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-service="parking"
+                    aria-label="Filtrar por parking" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="flex items-center gap-2 text-sm font-medium">
+                    <span class="material-symbols-outlined text-lg text-outline" aria-hidden="true">local_parking</span>
+                    <span>Parking</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <hr class="border-outline-variant/30">
+
+            <!-- Visited filter -->
+            <fieldset>
+              <legend class="block text-xs font-bold text-outline uppercase tracking-widest mb-3" data-i18n="explore.filters.status">Estado</legend>
+              <div class="space-y-2">
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-visited="true"
+                    aria-label="Filtrar por visitadas" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="flex items-center gap-2 text-sm font-medium">
+                    <span class="material-symbols-outlined text-lg text-outline" aria-hidden="true">check_circle</span>
+                    <span data-i18n="explore.filters.visited">Visitadas</span>
+                  </span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="checkbox" class="sr-only peer" data-filter-visited="false"
+                    aria-label="Filtrar por no visitadas" />
+                  <div
+                    class="custom-checkbox peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 w-5 h-5 rounded border-2 border-outline flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined text-white text-xs hidden">check</span>
+                  </div>
+                  <span class="flex items-center gap-2 text-sm font-medium">
+                    <span class="material-symbols-outlined text-lg text-outline"
+                      aria-hidden="true">radio_button_unchecked</span>
+                    <span data-i18n="explore.filters.notVisited">No visitadas</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+            </div>
+          </aside>
+
+          <!-- Beach Cards Grid -->
+          <section class="flex-1" aria-label="Listado de playas">
+            <div id="explore-cards-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8" aria-live="polite"
+              aria-label="Tarjetas de playas">
+              <!-- Rendered dynamically by main.js -->
+              <div class="skeleton aspect-[4/5] rounded-xl"></div>
+              <div class="skeleton aspect-[4/5] rounded-xl hidden md:block"></div>
+              <div class="skeleton aspect-[4/5] rounded-xl hidden xl:block"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     VIEW: FAVORITES (#favorites)
+════════════════════════════════════════════ -->
+  <section id="favorites" class="page-section section-reveal soft-band soft-band-blue"
+    aria-labelledby="favorites-heading">
+    <main class="pt-28 pb-20 max-w-screen-2xl mx-auto px-6 md:px-8">
+      <header class="mb-12">
+        <h2 id="favorites-heading"
+          class="text-4xl md:text-5xl font-extrabold font-headline tracking-tight text-on-surface mb-4"
+          data-i18n="favorites.title">Mis Playas</h2>
+        <p class="text-lg text-on-surface-variant max-w-2xl font-body" data-i18n="favorites.subtitle">Tu colección de
+          tesoros baleares y joyas ocultas a un paso.</p>
+      </header>
+      <div class="flex items-center justify-between mb-8">
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-primary" style="font-variation-settings:'FILL' 1"
+            aria-hidden="true">favorite</span>
+          <h3 class="text-2xl font-bold font-headline" data-i18n="favorites.saved">Calas guardadas</h3>
+        </div>
+      </div>
+      <div id="favorites-grid"
+        class="max-w-screen-xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-5"
+        aria-live="polite" aria-label="Tus playas favoritas">
+        <!-- Rendered dynamically by main.js -->
+      </div>
+    </main>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     VIEW: BEACH DETAIL (#beach/:id)
+════════════════════════════════════════════ -->
+  <div id="view-beach" role="dialog" aria-modal="true" aria-labelledby="beach-detail-title">
+    <div class="beach-modal-backdrop" data-close-beach aria-label="Cerrar detalle de playa"></div>
+    <div class="beach-modal-panel">
+      <main class="min-h-full">
+        <!-- Hero image -->
+        <div class="relative h-[55vh] overflow-hidden rounded-t-xl group">
+          <img id="beach-detail-img" src="./media/img/playas/cala-mondrago/pc/1.webp" alt="Imagen de la playa"
+            class="w-full h-full object-cover transition-opacity duration-300" loading="lazy" decoding="async" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent pointer-events-none"
+            aria-hidden="true">
+          </div>
+          <!-- Carousel Controls -->
+          <button id="beach-carousel-prev"
+            class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/30 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-primary transition-all opacity-0 group-hover:opacity-100 hidden z-20"
+            aria-label="Foto anterior">
+            <span class="material-symbols-outlined">chevron_left</span>
+          </button>
+          <button id="beach-carousel-next"
+            class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/30 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-primary transition-all opacity-0 group-hover:opacity-100 hidden z-20"
+            aria-label="Siguiente foto">
+            <span class="material-symbols-outlined">chevron_right</span>
+          </button>
+          <!-- Controls overlay -->
+          <div class="absolute top-4 left-4 right-4 flex justify-between items-start z-10">
+            <button data-close-beach
+              class="w-11 h-11 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-primary transition-all"
+              aria-label="Volver al listado">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+            </button>
+            <div class="flex gap-2">
+              <button id="beach-tts-btn"
+                class="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-primary transition-all"
+                aria-label="Escuchar descripción de la playa">
+                <span class="material-symbols-outlined" aria-hidden="true">volume_up</span>
+              </button>
+              <button id="beach-share-btn"
+                class="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-primary transition-all"
+                aria-label="Compartir esta playa">
+                <span class="material-symbols-outlined" aria-hidden="true">share</span>
+              </button>
+              <button id="beach-detail-visited-btn"
+                class="visited-btn w-10 h-10 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-primary transition-all"
+                data-visited-beach-id="" aria-label="Marcar como visitada" aria-pressed="false">
+                <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              </button>
+              <button id="beach-detail-fav-btn"
+                class="fav-btn w-10 h-10 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-error transition-all"
+                data-beach-id="" aria-label="Añadir a favoritos" aria-pressed="false">
+                <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+          </div>
+          <!-- Title overlay -->
+          <div class="absolute bottom-0 left-0 right-0 p-8 z-10 pointer-events-none">
+            <div id="beach-carousel-dots" class="flex gap-1.5 mb-3 hidden pointer-events-auto"></div>
+            <h2 id="beach-detail-title"
+              class="text-4xl md:text-5xl font-headline font-extrabold text-white mb-1 pointer-events-auto">—</h2>
+            <p id="beach-detail-region" class="text-white/80 text-lg">—</p>
+            <div class="flex items-center gap-3 mt-2">
+              <div class="flex items-center gap-1 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full">
+                <span class="material-symbols-outlined text-secondary-fixed text-sm"
+                  style="font-variation-settings:'FILL' 1" aria-hidden="true">star</span>
+                <span id="beach-detail-rating" class="text-white font-bold text-sm">—</span>
+              </div>
+              <span id="beach-detail-reviews" class="text-white/70 text-sm">—</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beach detail content -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 md:p-10">
+          <!-- Main content column -->
+          <div class="lg:col-span-8 space-y-10">
+
+            <!-- Feature chips -->
+            <div id="beach-detail-feature-chips" class="flex flex-wrap gap-2" role="list"
+              aria-label="Características de la playa"></div>
+
+            <!-- Description -->
+            <section aria-label="Descripción de la playa">
+              <h3 class="font-headline font-bold text-xl mb-4" data-i18n="beach.aboutCove">Sobre esta cala</h3>
+              <p id="beach-detail-desc" class="text-on-surface-variant leading-relaxed text-lg">—</p>
+            </section>
+
+
+            <!-- Access difficulty -->
+            <section aria-label="Dificultad de acceso">
+              <h3 class="font-headline font-bold text-xl mb-4 flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">hiking</span>
+                <span data-i18n="beach.difficulty">Dificultad de acceso</span>
+              </h3>
+              <div class="flex items-center gap-4">
+                <span id="beach-detail-access-difficulty" class="font-bold text-lg">—</span>
+                <div id="beach-detail-difficulty-bars" class="flex gap-1.5" aria-hidden="true"></div>
+              </div>
+            </section>
+
+            <!-- Fauna Marina Section (external data from pesca.json) -->
+            <section aria-labelledby="fauna-heading">
+              <h3 id="fauna-heading" class="font-headline font-bold text-xl mb-2 flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">set_meal</span>
+                <span data-i18n="beach.faunaTitle">Fauna Marina</span>
+              </h3>
+              <p class="text-sm text-on-surface-variant mb-4" data-i18n="beach.faunaSubtitle">
+                Especies de peces e información del entorno marino
+              </p>
+              <div id="beach-detail-fauna" aria-live="polite" class="flex flex-col gap-4">
+                <div class="skeleton h-24 rounded-xl"></div>
+              </div>
+            </section>
+
+            <!-- YouTube Video Section -->
+            <section id="beach-detail-video-section" aria-labelledby="video-heading" class="hidden">
+              <h3 id="video-heading" class="font-headline font-bold text-xl mb-4 flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1" aria-hidden="true">play_circle</span>
+                <span data-i18n="beach.videoTitle">Vídeo de la cala</span>
+              </h3>
+              <div class="aspect-[9/16] w-full max-w-[360px] mx-auto rounded-2xl overflow-hidden editorial-shadow bg-black relative">
+                <iframe id="beach-detail-video-iframe" class="w-full h-full border-0 absolute inset-0" src="" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  allowfullscreen loading="lazy"></iframe>
+                <video id="beach-detail-local-video" class="w-full h-full object-cover absolute inset-0 hidden" controls playsinline></video>
+              </div>
+            </section>
+
+            <!-- Reviews -->
+            <section aria-labelledby="reviews-heading">
+              <h3 id="reviews-heading" class="font-headline font-bold text-xl mb-6" data-i18n="beach.userReviews">Reseñas de usuarios</h3>
+
+              <!-- User reviews (from localStorage) -->
+              <div id="beach-local-reviews" class="mb-8 max-h-[350px] overflow-y-auto pr-2" aria-live="polite"></div>
+
+
+              <div class="bg-surface-container-low rounded-2xl p-6">
+                <h4 class="font-headline font-bold text-lg mb-4" data-i18n="beach.writeReview">Escribe tu reseña</h4>
+                <form id="review-form" novalidate>
+                  <!-- Star rating -->
+                  <div class="flex gap-1 mb-4" role="group" aria-label="Puntuación de la reseña">
+                    <button type="button" class="review-star" data-star="1" aria-label="1 estrella">
+                      <svg viewBox="0 0 24 24"
+                        class="w-8 h-8 text-amber-400 stroke-current fill-transparent transition-colors duration-200"
+                        stroke-width="1.5" stroke-linejoin="round">
+                        <path
+                          d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                      </svg>
+                    </button>
+                    <button type="button" class="review-star" data-star="2" aria-label="2 estrellas">
+                      <svg viewBox="0 0 24 24"
+                        class="w-8 h-8 text-amber-400 stroke-current fill-transparent transition-colors duration-200"
+                        stroke-width="1.5" stroke-linejoin="round">
+                        <path
+                          d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                      </svg>
+                    </button>
+                    <button type="button" class="review-star" data-star="3" aria-label="3 estrellas">
+                      <svg viewBox="0 0 24 24"
+                        class="w-8 h-8 text-amber-400 stroke-current fill-transparent transition-colors duration-200"
+                        stroke-width="1.5" stroke-linejoin="round">
+                        <path
+                          d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                      </svg>
+                    </button>
+                    <button type="button" class="review-star" data-star="4" aria-label="4 estrellas">
+                      <svg viewBox="0 0 24 24"
+                        class="w-8 h-8 text-amber-400 stroke-current fill-transparent transition-colors duration-200"
+                        stroke-width="1.5" stroke-linejoin="round">
+                        <path
+                          d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                      </svg>
+                    </button>
+                    <button type="button" class="review-star" data-star="5" aria-label="5 estrellas">
+                      <svg viewBox="0 0 24 24"
+                        class="w-8 h-8 text-amber-400 stroke-current fill-transparent transition-colors duration-200"
+                        stroke-width="1.5" stroke-linejoin="round">
+                        <path
+                          d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <!-- Text area -->
+                  <div class="mb-4">
+                    <label for="review-text" class="sr-only">Texto de la reseña</label>
+                    <textarea id="review-text"
+                      class="w-full bg-surface-container-lowest border border-outline-variant rounded-xl p-4 min-h-[120px] resize-y focus:outline-none focus:ring-2 focus:ring-primary"
+                      aria-required="true" data-i18n="[placeholder]beach.reviewPlaceholder"></textarea>
+                  </div>
+                  <p id="review-error" class="text-error text-sm mb-3 hidden" role="alert" aria-live="assertive"></p>
+                  <button type="submit"
+                    class="editorial-gradient px-6 py-3 text-white font-bold rounded-full flex items-center gap-2 hover:opacity-90 active:scale-95 transition-all">
+                    <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+                    <span data-i18n="beach.reviewSubmit">Publicar reseña</span>
+                  </button>
+                </form>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right sidebar -->
+          <aside class="lg:col-span-4" aria-label="Información de acceso y mapa">
+            <div class="sticky top-28 space-y-6">
+              <!-- Map card -->
+              <div class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_32px_rgba(0,29,52,0.06)]">
+                <div class="h-48 relative bg-surface-container overflow-hidden">
+                  <iframe id="beach-detail-map-iframe" class="w-full h-full border-0" src="" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="p-6 bg-surface-container-lowest">
+                  <a id="beach-detail-directions-btn" href="#" target="_blank" rel="noopener noreferrer"
+                    class="editorial-gradient w-full py-3 text-white font-bold rounded-full flex items-center justify-center gap-2 shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform active:scale-95"
+                    role="button" aria-label="Abrir navegación GPS">
+                    <span class="material-symbols-outlined" aria-hidden="true">directions</span>
+                    <span data-i18n="beach.howToGet">Cómo llegar</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Current conditions (live weather and waves) -->
+              <div class="bg-surface-container-lowest rounded-2xl p-6 editorial-shadow">
+                <h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+                  <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">partly_cloudy_day</span>
+                  <span data-i18n="beach.weather">Condiciones actuales</span>
+                </h3>
+                <div id="beach-detail-weather-section" aria-live="polite">
+                  <div class="animate-pulse flex flex-wrap gap-4">
+                    <div class="h-12 w-24 bg-surface-container rounded-lg"></div>
+                    <div class="h-12 w-24 bg-surface-container rounded-lg"></div>
+                    <div class="h-12 w-24 bg-surface-container rounded-lg"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+     AUTH MODAL — Google Sign-In
+════════════════════════════════════════════ -->
+  <div id="auth-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="auth-modal-content max-w-sm mx-auto text-center">
+
+      <!-- Header -->
+      <div class="flex justify-between items-center mb-6">
+        <div></div>
+        <button id="auth-modal-close"
+          class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-surface-container-high transition-colors"
+          aria-label="Cerrar modal"
+          data-i18n-aria="auth.closeModal">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Logo & title -->
+      <div class="mb-8">
+        <div class="text-4xl font-headline font-extrabold tracking-tight mb-2">
+          <span class="text-primary">Mallor</span><span class="text-on-surface">calas</span>
+        </div>
+        <h2 id="auth-modal-title" class="text-lg font-semibold text-on-surface-variant" data-i18n="auth.modalTitleLogin">
+          Accede para guardar tus playas favoritas
+        </h2>
+      </div>
+
+      <!-- Google Sign-In button (rendered by GSI) -->
+      <div class="flex justify-center mb-6">
+        <div id="google-signin-btn"></div>
+      </div>
+
+      <div class="flex items-center gap-3 mb-6">
+        <div class="h-px bg-outline-variant flex-1"></div>
+        <span class="text-xs text-on-surface-variant font-medium uppercase tracking-wider" data-i18n="auth.orEmail">O con tu email</span>
+        <div class="h-px bg-outline-variant flex-1"></div>
+      </div>
+
+      <!-- Email / Password Form -->
+      <form id="auth-email-form" class="text-left mb-6" novalidate>
+        <div class="mb-4" id="auth-name-field" style="display: none;">
+          <label for="auth-name" class="block text-sm font-bold text-on-surface mb-1" data-i18n="auth.nameLabel">Nombre</label>
+          <input type="text" id="auth-name"
+            class="w-full p-3 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none"
+            placeholder="Tu nombre" data-i18n="[placeholder]auth.namePlaceholder">
+        </div>
+        <div class="mb-4">
+          <label for="auth-email" class="block text-sm font-bold text-on-surface mb-1" data-i18n="auth.email">Correo electrónico</label>
+          <input type="email" id="auth-email" required
+            class="w-full p-3 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none"
+            placeholder="tu@email.com" data-i18n="[placeholder]auth.emailPlaceholder">
+        </div>
+        <div class="mb-4">
+          <label for="auth-password" class="block text-sm font-bold text-on-surface mb-1" data-i18n="auth.password">Contraseña</label>
+          <input type="password" id="auth-password" required minlength="6"
+            class="w-full p-3 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none"
+            placeholder="••••••••">
+        </div>
+        <p id="auth-error-msg" class="text-error text-sm font-medium mb-4 hidden"></p>
+        <button type="submit" id="auth-submit-btn"
+          class="w-full bg-primary text-white font-bold py-3 px-4 rounded-full hover:bg-primary/90 transition-colors"
+          data-i18n="auth.login">
+          Iniciar sesión
+        </button>
+      </form>
+
+      <div class="text-sm text-on-surface-variant mb-6">
+        <span id="auth-toggle-text" data-i18n="auth.noAccount">¿No tienes cuenta?</span>
+        <button type="button" id="auth-toggle-btn" class="text-primary font-bold hover:underline" data-i18n="auth.registerLink">Regístrate</button>
+      </div>
+
+      <p class="text-xs text-on-surface-variant/70 leading-relaxed px-4" data-i18n="auth.footerNotice">
+        Al continuar, aceptas que se almacene tu sesión en este dispositivo.
+        Tus datos nunca se envían a ningún servidor propio.
+      </p>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+     TOAST NOTIFICATIONS
+════════════════════════════════════════════ -->
+  <div id="toast-container" role="status" aria-live="polite" aria-label="Notificaciones"></div>
+
+
+
+  <!-- 🔹 SOPORTE Y ATENCIÓN AL USUARIO 🔹 -->
+  <section id="support" class="bg-slate-50 dark:bg-surface-container-lowest py-16 border-t border-outline-variant/10" aria-labelledby="support-title">
+    <div class="max-w-screen-xl mx-auto px-6 text-center">
+      <h2 id="support-title" class="font-headline font-extrabold text-3xl md:text-4xl text-on-surface tracking-wide mb-3" data-i18n="support.title">
+        Soporte y Atención al Usuario
+      </h2>
+      <p class="text-on-surface-variant mb-12 max-w-2xl mx-auto text-sm md:text-base leading-relaxed" data-i18n="support.subtitle">
+        Si has descubierto una nueva cala, encuentras algún dato incorrecto o simplemente quieres saludarnos, ¡escríbenos! Juntos mejoramos Mallorcalas cada día.
+      </p>
+
+      <!-- Support Card -->
+      <div class="bg-white dark:bg-surface-container rounded-3xl p-8 md:p-12 max-w-3xl mx-auto border-t-4 border-primary shadow-xl shadow-slate-200/50 dark:shadow-black/20 flex flex-col items-center">
+        <!-- Icon Chat -->
+        <div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-3xl text-primary" style="font-variation-settings: 'FILL' 1" aria-hidden="true">forum</span>
+        </div>
+
+        <h3 class="font-headline font-bold text-2xl text-on-surface mb-2" data-i18n="support.cardTitle">Envíanos tu mensaje</h3>
+        <p class="text-on-surface-variant text-sm md:text-base mb-8 max-w-xl leading-relaxed text-center mx-auto" data-i18n="support.cardSubtitle">
+          Tu opinión es clave para mantener nuestra guía viva y actualizada. Cuéntanos qué necesitas o cómo podemos mejorar tu experiencia explorando la isla.
+        </p>
+
+        <!-- Form -->
+        <form id="support-form" class="w-full text-left" novalidate>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <!-- Nombre -->
+            <div>
+              <label for="support-name" class="block text-xs font-bold text-on-surface uppercase tracking-wider mb-2" data-i18n="support.name">Nombre</label>
+              <input type="text" id="support-name" required
+                class="w-full p-4 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all duration-200"
+                data-i18n="[placeholder]support.namePlaceholder" placeholder="Tu nombre">
+            </div>
+            <!-- Apellidos -->
+            <div>
+              <label for="support-lastname" class="block text-xs font-bold text-on-surface uppercase tracking-wider mb-2" data-i18n="support.lastname">Apellidos</label>
+              <input type="text" id="support-lastname" required
+                class="w-full p-4 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all duration-200"
+                data-i18n="[placeholder]support.lastnamePlaceholder" placeholder="Tus apellidos">
+            </div>
+            <!-- Email -->
+            <div>
+              <label for="support-email" class="block text-xs font-bold text-on-surface uppercase tracking-wider mb-2" data-i18n="support.email">Email</label>
+              <input type="email" id="support-email" required
+                class="w-full p-4 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all duration-200"
+                data-i18n="[placeholder]support.emailPlaceholder" placeholder="nombre@ejemplo.com">
+            </div>
+            <!-- Asunto -->
+            <div>
+              <label for="support-subject" class="block text-xs font-bold text-on-surface uppercase tracking-wider mb-2" data-i18n="support.subject">Asunto</label>
+              <input type="text" id="support-subject" required
+                class="w-full p-4 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all duration-200"
+                data-i18n="[placeholder]support.subjectPlaceholder" placeholder="Tema del mensaje">
+            </div>
+            <!-- Mensaje -->
+            <div class="col-span-full">
+              <label for="support-message" class="block text-xs font-bold text-on-surface uppercase tracking-wider mb-2" data-i18n="support.message">Mensaje</label>
+              <textarea id="support-message" required rows="5"
+                class="w-full p-4 rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all duration-200 resize-y"
+                data-i18n="[placeholder]support.messagePlaceholder" placeholder="Escribe tu consulta aquí"></textarea>
+            </div>
+          </div>
+
+          <!-- Submit button -->
+          <div class="flex justify-center mt-8">
+            <button type="submit"
+              class="bg-primary hover:bg-primary/95 text-white font-bold py-3.5 px-8 rounded-full flex items-center justify-center gap-2 shadow-lg shadow-primary/25 hover:scale-[1.03] active:scale-[0.97] transition-all duration-200 cursor-pointer">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">send</span>
+              <span data-i18n="support.sendBtn">Enviar Mensaje</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     PRIVACY MODAL
+════════════════════════════════════════════ -->
+  <div id="privacy-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+    <div class="auth-modal-content max-w-2xl mx-auto text-left relative bg-surface-container-lowest p-6 md:p-8 shadow-xl">
+      <!-- Header -->
+      <div class="flex justify-between items-center mb-6">
+        <h2 id="privacy-modal-title" class="text-2xl font-headline font-extrabold text-on-surface" data-i18n="privacy.title">
+          Política de Privacidad
+        </h2>
+        <button id="privacy-modal-close" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-surface-container-high transition-colors" aria-label="Cerrar modal">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Content -->
+      <div class="space-y-4 text-on-surface-variant font-body text-sm leading-relaxed max-h-[60vh] overflow-y-auto pr-2 custom-scrollbar">
+        <p data-i18n="privacy.p1">En Mallorcalas respetamos tu privacidad. Esta web utiliza <strong>almacenamiento local</strong>, tecnologías integradas en tu navegador, que son estrictamente necesarias para el correcto funcionamiento de la plataforma.</p>
+        <p data-i18n="privacy.p2"><strong>¿Para qué usamos estos datos?</strong></p>
+        <ul class="list-disc pl-5 space-y-2">
+          <li data-i18n="privacy.l1">Para recordar tus preferencias visuales (modo claro/oscuro) y de idioma.</li>
+          <li data-i18n="privacy.l2">Para mantener tu sesión de usuario iniciada de forma segura si decides acceder con tu cuenta de Google.</li>
+          <li data-i18n="privacy.l3">Para almacenar temporalmente información de las playas y acelerar los tiempos de carga, reduciendo el consumo de datos.</li>
+        </ul>
+        <p data-i18n="privacy.p3"><strong>Cero Rastreo Publicitario</strong><br>No utilizamos cookies de terceros, píxeles de seguimiento ni herramientas de analítica para rastrear tu navegación. La información almacenada se queda exclusivamente en tu dispositivo local.</p>
+        <p data-i18n="privacy.p4">Al utilizar esta plataforma, aceptas el uso de estas tecnologías puramente funcionales y necesarias.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+     PROJECT INFO MODAL
+════════════════════════════════════════════ -->
+  <div id="project-info-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="project-info-title">
+    <div class="auth-modal-content max-w-2xl mx-auto text-left relative bg-surface-container-lowest p-6 md:p-8 shadow-xl">
+      <!-- Header -->
+      <div class="flex justify-between items-center mb-6">
+        <h2 id="project-info-title" class="text-2xl font-headline font-extrabold text-on-surface" data-i18n="projectInfo.title">
+          Información del Proyecto
+        </h2>
+        <button id="project-info-close" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-surface-container-high transition-colors" aria-label="Cerrar modal">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Content -->
+      <div class="space-y-4 text-on-surface-variant font-body text-sm leading-relaxed max-h-[60vh] overflow-y-auto pr-2 custom-scrollbar">
+        <p data-i18n="projectInfo.p1">Esta plataforma es un <strong>proyecto académico y experimental</strong> creado con fines educativos. Su objetivo es demostrar buenas prácticas de diseño web, desarrollo front-end e integración de herramientas modernas de mapas y climatología.</p>
+        <p data-i18n="projectInfo.p2">Los datos sobre las calas, los servicios y la meteorología no provienen de una entidad oficial ni pretenden ser una guía definitiva o profesional.</p>
+        <p data-i18n="projectInfo.p3">Para información oficial sobre el estado del mar, accesibilidad en tiempo real o normativas locales, por favor consulta fuentes gubernamentales o los ayuntamientos de las Islas Baleares.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+     SHARED FOOTER
+════════════════════════════════════════════ -->
+  <!-- 🔹 NUESTRO EQUIPO 🔹 -->
+  <section id="team" class="max-w-screen-xl mx-auto px-6 mb-24 mt-10 text-center" aria-labelledby="team-title">
+    <h2 id="team-title"
+      class="font-headline font-extrabold text-3xl md:text-4xl text-on-surface tracking-wide mb-2 uppercase"
+      data-i18n="team.title">LOS CREADORES</h2>
+    <p class="italic text-primary mb-12 font-serif text-lg max-w-2xl mx-auto" data-i18n="team.subtitle">
+      Tres amantes del Mediterráneo y la tecnología, unidos con un único propósito: llevarte a los rincones más mágicos
+      de nuestra isla.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+      <!-- Member 1 -->
+      <article
+        class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow border border-outline-variant/20 flex flex-col items-center">
+        <div
+          class="w-20 h-20 rounded-full overflow-hidden mb-5 bg-surface-variant flex items-center justify-center border border-outline-variant/30">
+          <img src="./media/img/autores/alejandro-p.jpeg" alt="Alejandro Pizzi Salas" class="w-full h-full object-cover scale-125" loading="lazy" decoding="async"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <span class="material-symbols-outlined text-5xl text-outline hidden">sailing</span>
+        </div>
+        <h3 class="font-bold text-[15px] md:text-base text-on-surface mb-0 text-center leading-tight">Alejandro Pizzi
+          Salas</h3>
+      </article>
+
+      <!-- Member 2 -->
+      <article
+        class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow border border-outline-variant/20 flex flex-col items-center">
+        <div
+          class="w-20 h-20 rounded-full overflow-hidden mb-5 bg-surface-variant flex items-center justify-center border border-outline-variant/30">
+          <img src="./media/img/autores/ivan.jpeg" alt="Iván Moreno de la Bandera" class="w-full h-full object-cover scale-125" loading="lazy" decoding="async"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <span class="material-symbols-outlined text-5xl text-outline hidden">water</span>
+        </div>
+        <h3 class="font-bold text-[15px] md:text-base text-on-surface mb-0 text-center leading-tight">Iván Moreno de la
+          Bandera</h3>
+      </article>
+
+      <!-- Member 3 -->
+      <article
+        class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow border border-outline-variant/20 flex flex-col items-center">
+        <div
+          class="w-20 h-20 rounded-full overflow-hidden mb-5 bg-surface-variant flex items-center justify-center border border-outline-variant/30">
+          <img src="./media/img/autores/alejandro-m.jpeg" alt="Alejandro Masmiquel Casado"
+            class="w-full h-full object-cover scale-125" loading="lazy" decoding="async"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <span class="material-symbols-outlined text-5xl text-outline hidden">explore</span>
+        </div>
+        <h3 class="font-bold text-[15px] md:text-base text-on-surface mb-0 text-center leading-tight">Alejandro
+          Masmiquel Casado</h3>
+      </article>
+    </div>
+  </section>
+
+  <footer class="w-full py-12 px-6 md:px-8 mt-auto bg-slate-50" role="contentinfo">
+    <div
+      class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between items-start gap-8 border-t border-slate-200/50 pt-12">
+      <div>
+        <div class="font-headline font-bold text-xl mb-4">
+          <span class="text-primary">Mallor</span><span class="text-slate-900">calas</span>
+        </div>
+        <p class="font-body text-sm text-slate-500 max-w-xs leading-relaxed" data-i18n="footer.rights">
+          &copy; 2026 Mallorcalas &mdash; Editorial Mediterráneo.<br />
+          <span data-i18n="footer.desc">Creando experiencias digitales premium para exploradores de la isla.</span>
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-x-12 gap-y-6">
+        <nav aria-label="Navegación de plataforma">
+          <span class="text-slate-900 font-bold text-xs uppercase tracking-widest block mb-3"
+            data-i18n="footer.platform">Plataforma</span>
+          <ul class="space-y-2">
+            <li><button class="nav-link font-body text-sm text-slate-500 hover:text-sky-600 transition-colors text-left" data-nav-page="explore" data-scroll-target="explore" data-i18n="nav.explore">Explorar</button></li>
+            <li><button class="nav-link font-body text-sm text-slate-500 hover:text-sky-600 transition-colors text-left" data-nav-page="nearby" data-scroll-target="nearby" data-i18n="nav.nearby">Cercanas</button></li>
+            <li><button class="nav-link font-body text-sm text-slate-500 hover:text-sky-600 transition-colors text-left" data-nav-page="map" data-scroll-target="map" data-i18n="nav.map">Mapa</button></li>
+            <li><button class="nav-link font-body text-sm text-slate-500 hover:text-sky-600 transition-colors text-left" data-nav-page="support" data-scroll-target="support" data-i18n="nav.support">Soporte</button></li>
+          </ul>
+        </nav>
+        <nav aria-label="Navegación legal">
+          <span class="text-slate-900 font-bold text-xs uppercase tracking-widest block mb-3"
+            data-i18n="footer.legal">Legal</span>
+          <ul class="space-y-2">
+            <li><button id="project-info-link" class="font-body text-sm text-slate-500 hover:text-sky-600 transition-colors text-left"
+                data-i18n="footer.projectInfo">Información del proyecto</button></li>
+            <li><button id="privacy-link" class="font-body text-sm text-slate-500 hover:text-sky-600 transition-colors text-left"
+                data-i18n="footer.privacy">Política de privacidad</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="lg:text-right">
+        <div class="hidden md:flex gap-4 lg:justify-end">
+          <button class="w-10 h-10 rounded-full bg-slate-200 dark:bg-surface-container-high text-slate-700 dark:text-on-surface flex items-center justify-center hover:opacity-80 transition-opacity"
+            aria-label="Compartir enlace" onclick="if(navigator.share) navigator.share({title: document.title, url: window.location.href}); else { navigator.clipboard.writeText(window.location.href); alert('Enlace copiado al portapapeles'); }">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">share</span>
+          </button>
+          <a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-surface-container-high text-slate-700 dark:text-on-surface flex items-center justify-center hover:opacity-80 transition-opacity"
+            href="#support-title" aria-label="Ir a comentarios">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">mail</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+     SHARED MOBILE BOTTOM NAV
+════════════════════════════════════════════ -->
+  <nav
+    class="md:hidden fixed bottom-0 w-full bg-white/90 backdrop-blur-lg border-t border-slate-100 z-50 px-6 py-3 flex justify-between items-center"
+    aria-label="Navegación móvil">
+    <button class="mob-nav-btn active" data-nav-page="home" data-scroll-target="home" aria-label="Inicio">
+      <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">home</span>
+      <span data-i18n="nav.home">Inicio</span>
+    </button>
+    <button class="mob-nav-btn" data-nav-page="map" data-scroll-target="map" aria-label="Mapa">
+      <span class="material-symbols-outlined" aria-hidden="true">map</span>
+      <span data-i18n="nav.map">Mapa</span>
+    </button>
+    <button class="mob-nav-btn" data-nav-page="explore" data-scroll-target="explore" aria-label="Explorar">
+      <span class="material-symbols-outlined" aria-hidden="true">explore</span>
+      <span data-i18n="nav.explore">Explorar</span>
+    </button>
+    <button class="mob-nav-btn" data-nav-page="favorites" data-scroll-target="favorites" aria-label="Favoritas">
+      <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+      <span data-i18n="nav.favorites">Favoritas</span>
+    </button>
+  </nav>
+
+
+
+  <!-- ══════════════════════════════════════════
+     APP SCRIPTS
+════════════════════════════════════════════ -->
+
+  <!-- Checkbox interaction enhancement -->
+  <script>
+    // Enhance custom checkbox visuals (native inputs are sr-only)
+    document.addEventListener('change', function (e) {
+      const cb = e.target;
+      if (!cb.matches('[data-filter-zone], [data-filter-difficulty]')) return;
+      const visual = cb.nextElementSibling;
+      if (!visual) return;
+      if (cb.checked) {
+        visual.classList.add('bg-primary', 'border-primary');
+        visual.querySelector('span')?.classList.remove('hidden');
+      } else {
+        visual.classList.remove('bg-primary', 'border-primary');
+        visual.querySelector('span')?.classList.add('hidden');
+      }
+    });
+
+    // Mobile profile button → open auth modal
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('mob-login-btn')?.addEventListener('click', () => {
+        document.getElementById('nav-profile-btn')?.click();
+      });
+    });
+  </script>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+  <!-- Map initialization — plain script, no modules needed -->
+  <script>
+    (function () {
+      var MALLORCA = [39.6953, 3.0176];
+      var leafletMap = null;
+      var allPlayas = [];
+      var activeSustratoFilter = 'all';
+      var activeDifficultyFilter = 'all';
+
+      function diffColor(access) {
+        var a = (access || '').toLowerCase();
+        if (a.indexOf('facil') !== -1) return '#10b981';
+        if (a.indexOf('dificil') !== -1) return '#ef4444';
+        return '#f59e0b';
+      }
+      function diffLabel(access) {
+        var a = (access || '').toLowerCase();
+        if (a.indexOf('facil') !== -1) return typeof i18next !== 'undefined' ? i18next.t('explore.filters.difficulties.facil') : 'Fácil';
+        if (a.indexOf('dificil') !== -1) return typeof i18next !== 'undefined' ? i18next.t('explore.filters.difficulties.dificil') : 'Difícil';
+        return typeof i18next !== 'undefined' ? i18next.t('explore.filters.difficulties.media') : 'Media';
+      }
+      function starsHTML(rating) {
+        var r = Math.round(rating || 0), s = '';
+        for (var i = 1; i <= 5; i++) s += i <= r ? '★' : '☆';
+        return s;
+      }
+
+      function buildMap(playas) {
+        var container = document.getElementById('leaflet-map');
+        if (!container || typeof L === 'undefined') return null;
+
+        // Destroy previous instance
+        if (leafletMap) { try { leafletMap.remove(); } catch (e) { } leafletMap = null; }
+        // Reset container
+        container.innerHTML = '';
+        container._leaflet_id = null;
+
+        var map = L.map('leaflet-map', {
+          center: MALLORCA, zoom: 9,
+          scrollWheelZoom: false
+        });
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '© <a href="https://openstreetmap.org/copyright">OpenStreetMap</a>',
+          maxZoom: 18
+        }).addTo(map);
+
+        // Enable scroll zoom only when user clicks inside
+        container.addEventListener('click', function () { map.scrollWheelZoom.enable(); });
+        container.addEventListener('mouseleave', function () { map.scrollWheelZoom.disable(); });
+
+        var markers = [];
+        playas.forEach(function (beach) {
+          if (!beach.lat || !beach.lng) return;
+
+          // Marker color and icon based on sustrato
+          var pinColor = '#f59e0b'; // default: arena_fina (amber)
+          var pinIcon = '🏖️';
+          if (beach.sustrato === 'piedras')    { pinColor = '#6b7c8d'; pinIcon = '🗻'; }
+          if (beach.sustrato === 'rocosa')     { pinColor = '#475569'; pinIcon = '⛰️'; }
+          if (beach.sustrato === 'conchas_coral') { pinColor = '#f43f5e'; pinIcon = '🐚'; }
+          var dc = diffColor(beach.access);
+          var dl = diffLabel(beach.access);
+
+          var feats = (beach.features || []).map(function (f) {
+            if (f === 'parking') return '🅿️';
+            if (f === 'restaurante') return '🍽️';
+            if (f === 'accesible') return '♿';
+            return '';
+          }).join(' ');
+
+          var icon = L.divIcon({
+            className: 'beach-map-marker',
+            html: '<div class="marker-pin" style="background:' + pinColor + '"><span class="marker-icon">' + pinIcon + '</span></div>',
+            iconSize: [36, 44],
+            iconAnchor: [18, 44],
+            popupAnchor: [0, -48]
+          });
+
+          var isEn = document.documentElement.lang === 'en';
+          var desc = (isEn ? beach.description_en : beach.description) || beach.description || '';
+          var typeLabel = (typeof i18next !== 'undefined' ? i18next.t('beach.sustratos.' + beach.sustrato) : '') || beach.sustrato || '';
+          var zoneLabel = (isEn ? beach.zone_en : beach.zone) || beach.zone || '';
+          var reviewsText = typeof i18next !== 'undefined' ? i18next.t('beach.reviews') : 'reseñas';
+          var buttonText = isEn ? 'View detail →' : 'Ver detalle →';
+
+          var popupHTML =
+            '<div class="map-popup">' +
+            '<div class="map-popup-img">' +
+            '<img src="' + (beach.img || './media/img/playas/cala-mondrago/1.webp') + '" alt="' + beach.name + '" onerror="this.src=\'./media/img/playas/cala-mondrago/1.webp\'"/>' +
+            '<div class="map-popup-badge" style="background:' + dc + '">' + dl + '</div>' +
+            '</div>' +
+            '<div class="map-popup-body">' +
+            '<h3 class="map-popup-title">' + beach.name + '</h3>' +
+            '<p class="map-popup-region">' + beach.region + ' · ' + zoneLabel + '</p>' +
+            '<div class="map-popup-rating">' +
+            '<span class="map-popup-stars">' + starsHTML(beach.rating) + '</span>' +
+            '<span class="map-popup-score">' + beach.rating + '</span>' +
+            '<span class="map-popup-reviews">(' + beach.reviews + ' ' + reviewsText + ')</span>' +
+            '</div>' +
+            '<div class="map-popup-type">' +
+            '<span class="map-popup-chip">' + typeLabel + '</span>' +
+            (feats ? '<span class="map-popup-features">' + feats + '</span>' : '') +
+            '</div>' +
+            '<p class="map-popup-desc">' + desc.substring(0, 95) + '…</p>' +
+            '<button class="map-popup-btn" onclick="window.location.hash=\'beach/' + beach.id + '\'">' + buttonText + '</button>' +
+            '</div></div>';
+
+          var marker = L.marker([beach.lat, beach.lng], { icon: icon, title: beach.name });
+          marker.bindPopup(popupHTML, { maxWidth: 270, minWidth: 250, className: 'leaflet-beach-popup', closeButton: true });
+          marker.addTo(map);
+          markers.push(marker);
+        });
+
+        if (markers.length > 1) {
+          var group = L.featureGroup(markers);
+          map.fitBounds(group.getBounds().pad(0.12), { maxZoom: 9 });
+        }
+
+        // Legend
+        var legend = L.control({ position: 'bottomright' });
+        legend.onAdd = function () {
+          var d = L.DomUtil.create('div', 'map-legend');
+          var isEn = document.documentElement.lang === 'en';
+          d.innerHTML = '<div class="map-legend-inner">' +
+            '<p class="map-legend-title">' + (isEn ? 'Substrate' : 'Sustrato') + '</p>' +
+            '<div class="map-legend-item"><span class="map-legend-dot" style="background:#f59e0b"></span>' + (isEn ? 'Fine sand' : 'Arena fina') + '</div>' +
+            '<div class="map-legend-item"><span class="map-legend-dot" style="background:#6b7c8d"></span>' + (isEn ? 'Pebbles' : 'Piedras') + '</div>' +
+            '<div class="map-legend-item"><span class="map-legend-dot" style="background:#64748b"></span>' + (isEn ? 'Rocky' : 'Rocosa') + '</div>' +
+            '</div>';
+          return d;
+        };
+        legend.addTo(map);
+
+
+        // My location button
+        var locCtrl = L.control({ position: 'topleft' });
+        locCtrl.onAdd = function () {
+          var btn = L.DomUtil.create('button', 'map-locate-btn');
+          btn.innerHTML = '📍'; btn.title = 'Mi ubicación';
+          btn.onclick = function () {
+            if (!navigator.geolocation) return;
+            btn.innerHTML = '⏳';
+            navigator.geolocation.getCurrentPosition(function (pos) {
+              L.circleMarker([pos.coords.latitude, pos.coords.longitude], {
+                radius: 10, fillColor: '#005e97', color: '#fff', weight: 3, fillOpacity: 0.9
+              }).addTo(map).bindPopup('📍 Estás aquí').openPopup();
+              map.setView([pos.coords.latitude, pos.coords.longitude], 12);
+              btn.innerHTML = '📍';
+            }, function () { btn.innerHTML = '📍'; });
+          };
+          return btn;
+        };
+        locCtrl.addTo(map);
+
+        return map;
+      }
+
+      function applyCombinedMapFilters() {
+        if (!allPlayas || allPlayas.length === 0) return;
+        var countEl = document.getElementById('map-beach-count');
+        
+        var filtered = allPlayas.filter(function (b) {
+          // 1. Sustrato check
+          var matchesSustrato = true;
+          if (activeSustratoFilter !== 'all') {
+            matchesSustrato = (b.sustrato === activeSustratoFilter);
+          }
+          
+          // 2. Difficulty check
+          var matchesDifficulty = true;
+          if (activeDifficultyFilter !== 'all') {
+            var acc = (b.access || b.accessDifficulty || '').toLowerCase();
+            if (activeDifficultyFilter === 'facil') {
+              matchesDifficulty = (acc.indexOf('facil') !== -1 || acc.indexOf('easy') !== -1);
+            } else if (activeDifficultyFilter === 'dificil') {
+              matchesDifficulty = (acc.indexOf('dificil') !== -1 || acc.indexOf('hard') !== -1);
+            } else if (activeDifficultyFilter === 'medio') {
+              matchesDifficulty = (acc.indexOf('facil') === -1 && acc.indexOf('easy') === -1 && acc.indexOf('dificil') === -1 && acc.indexOf('hard') === -1);
+            }
+          }
+          
+          return matchesSustrato && matchesDifficulty;
+        });
+
+        var isEn = document.documentElement.lang === 'en';
+        if (countEl) {
+          if (activeSustratoFilter === 'all' && activeDifficultyFilter === 'all') {
+            countEl.textContent = isEn
+              ? 'Showing all coves (' + allPlayas.length + ')'
+              : 'Mostrando todas las calas (' + allPlayas.length + ')';
+          } else {
+            countEl.textContent = isEn
+              ? 'Showing ' + filtered.length + ' coves'
+              : 'Mostrando ' + filtered.length + ' calas';
+          }
+        }
+        leafletMap = buildMap(filtered);
+      }
+
+
+      function initMap() {
+        if (typeof L === 'undefined') {
+          setTimeout(initMap, 200); return;
+        }
+
+        // Set up filter buttons right away so they are responsive
+        document.querySelectorAll('.map-filter-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var filterVal = btn.dataset.mapFilter;
+            
+            // Check which group this button belongs to
+            var isSustrato = (filterVal === 'all' || filterVal === 'arena_fina' || filterVal === 'piedras' || filterVal === 'rocosa');
+            
+            if (isSustrato) {
+              // Deactivate other sustrato buttons
+              document.querySelectorAll('.map-filter-btn').forEach(function (b) {
+                var val = b.dataset.mapFilter;
+                var bIsSustrato = (val === 'all' || val === 'arena_fina' || val === 'piedras' || val === 'rocosa');
+                if (bIsSustrato) {
+                  b.classList.remove('active');
+                  b.setAttribute('aria-pressed', 'false');
+                }
+              });
+              btn.classList.add('active');
+              btn.setAttribute('aria-pressed', 'true');
+              activeSustratoFilter = filterVal;
+            } else {
+              // It's a difficulty button: facil, medio, dificil
+              if (btn.classList.contains('active')) {
+                // Toggle off
+                btn.classList.remove('active');
+                btn.setAttribute('aria-pressed', 'false');
+                activeDifficultyFilter = 'all';
+              } else {
+                // Deactivate other difficulty buttons
+                document.querySelectorAll('.map-filter-btn').forEach(function (b) {
+                  var val = b.dataset.mapFilter;
+                  var bIsDiff = (val === 'facil' || val === 'medio' || val === 'dificil');
+                  if (bIsDiff) {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-pressed', 'false');
+                  }
+                });
+                btn.classList.add('active');
+                btn.setAttribute('aria-pressed', 'true');
+                activeDifficultyFilter = filterVal;
+              }
+            }
+            
+            applyCombinedMapFilters();
+          });
+        });
+
+        // Setup langChanged listener
+        window.addEventListener('langChanged', function () {
+          applyCombinedMapFilters();
+        });
+
+        var mapLoaded = false;
+
+        function handlePlayas(data) {
+          if (!data || data.length === 0) return;
+          mapLoaded = true;
+          allPlayas = data;
+          applyCombinedMapFilters();
+        }
+
+        // Listen for playasLoaded event to load live database data
+        window.addEventListener('playasLoaded', function (e) {
+          handlePlayas(e.detail);
+        });
+
+        // If the module script has already loaded the data, consume it immediately
+        if (window.playasData && window.playasData.length) {
+          handlePlayas(window.playasData);
+        } else {
+          // Robust fallback: if main.js fails to fire after 3.5 seconds, load from static json
+          setTimeout(function () {
+            if (!mapLoaded && (!allPlayas || allPlayas.length === 0)) {
+              console.warn('[Map] 3.5s Timeout reached. Loading static fallback...');
+              fetch('./data/playas.json')
+                .then(function (r) { return r.json(); })
+                .then(function (data) {
+                  if (!mapLoaded && (!allPlayas || allPlayas.length === 0)) {
+                    handlePlayas(data);
+                  }
+                }).catch(function (e) { console.error('[Map] Fetch fallback error:', e); });
+            }
+          }, 3500);
+        }
+      }
+
+      // Bridge: hash navigation when popup button clicked
+      window.addEventListener('hashchange', function () {
+        var hash = window.location.hash.slice(1);
+        if (hash.startsWith('beach/')) {
+          // main.js router will handle it
+          window.dispatchEvent(new Event('popstate'));
+        }
+      });
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMap);
+      } else {
+        initMap();
+      }
+    })();
+  </script>
+
+  <!-- i18next Libraries (loaded non-blocking before main app) -->
+  <script defer src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+  <script defer src="https://unpkg.com/i18next-http-backend/i18nextHttpBackend.min.js"></script>
+  <script type="module" src="./js/main.js"></script>
+  <button id="back-to-top" class="fixed bottom-8 right-8 z-[9999] w-12 h-12 rounded-full bg-primary text-white shadow-lg
+         hidden md:flex items-center justify-center hover:scale-110 transition-all opacity-0 pointer-events-none" aria-label="Volver arriba">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script>
+    const backToTopBtn = document.getElementById("back-to-top");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.remove("opacity-0", "pointer-events-none");
+        backToTopBtn.classList.add("opacity-100");
+      } else {
+        backToTopBtn.classList.add("opacity-0", "pointer-events-none");
+        backToTopBtn.classList.remove("opacity-100");
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+</body>
+
+</html>
+
