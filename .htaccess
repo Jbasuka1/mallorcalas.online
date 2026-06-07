@@ -1,0 +1,49 @@
+<IfModule mod_expires.c>
+    # Activar la caducidad (caching)
+    ExpiresActive On
+
+    # Establecer la caché predeterminada en 1 semana
+    ExpiresDefault "access plus 1 week"
+
+    # Imágenes, vídeos y fuentes web (Archivos estáticos pesados)
+    # Lighthouse exige que estos recursos tengan un año (31536000 segundos) de caché.
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType video/mp4 "access plus 1 year"
+    ExpiresByType video/webm "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+
+    # CSS y JavaScript (1 mes)
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+
+    # Forzar la revalidación del HTML para asegurar que siempre ven los cambios de contenido
+    ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Permitir CORS para que otros grupos puedan consumir nuestro JSON
+    <FilesMatch "\.json$">
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+
+    # Añadir encabezados explícitos de Cache-Control para Lighthouse
+    <FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|ico|mp4|webm|woff2)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>
